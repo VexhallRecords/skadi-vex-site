@@ -1,0 +1,65 @@
+:root{color-scheme:dark;--gold:#dfbf85;--line:#ffffff26;--paper:#faf5ec}
+*{box-sizing:border-box}
+body{margin:0;background:#08090b;color:var(--paper);font:16px Arial,Helvetica,sans-serif}
+header,footer{display:flex;justify-content:space-between;align-items:center;padding:24px 5%;border-bottom:1px solid var(--line);font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:64px;color:#ccc2b1;font-size:13px}
+a{color:inherit;text-decoration:none}
+a:hover,b,em,.label,h2,strong,footer span{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.brand,.label,h2,label,small{font:bold 12px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.brand{font-size:clamp(15px,3vw,21px);font-weight:900}
+h1{font-size:clamp(38px,5vw,74px);text-transform:uppercase;letter-spacing:-.05em;line-height:.94;margin:14px 0 24px;font-weight:900}
+em{font-family:Georgia,serif;font-weight:normal}
+.banner{padding:clamp(40px,6vw,96px) 7%;background:linear-gradient(90deg,#08090b 10%,#08090bf5 35%,transparent 80%),url(../assets/wolf-run.webp) right 17% / 60% auto no-repeat;border-bottom:1px solid var(--line)}
+.banner h1{font-size:clamp(45px,8vw,120px);margin-bottom:0}
+.catalogue{max-width:900px;width:90%;margin:44px auto}
+input,select,button,.listen a{background:#141518;border:1px solid #ffffff38;color:inherit;border-radius:6px;font:600 14px Arial;padding:12px;min-height:44px}
+input{display:block;width:100%;font-size:16px;font-weight:400;margin:14px 0 28px;padding:16px}
+.track{display:flex;align-items:center;gap:4%;border-block:1px solid var(--line);padding:18px 0;font:bold clamp(21px,4vw,32px) Georgia,serif}
+.track img{width:min(20%,90px);height:auto;border-radius:4px}
+small{display:block;margin-top:8px;font-size:10px;color:#bdb6ab}
+strong{margin-left:auto;font:600 14px Arial}
+.spread{width:min(90%,1200px);margin:40px auto;display:grid;grid-template-columns:36% 1fr;gap:8%;align-items:start}
+aside{position:sticky;top:28px}
+aside img{width:min(100%,48vh);border-radius:6px;margin-bottom:12px}
+.listen,.controls{display:flex;gap:8px;flex-wrap:wrap}
+.listen a:first-child,#scroll{background:var(--gold);color:#100e0a}
+.controls{position:sticky;top:0;padding:14px 0;background:#08090b;border-bottom:1px solid var(--line);gap:6px}
+[hidden]{display:none!important}
+button,select{cursor:pointer}
+button:hover:not(:disabled),select:hover,.listen a:hover{border-color:var(--gold);filter:brightness(1.15)}
+button:disabled{opacity:.5;cursor:default}
+#words{font:var(--size,22px)/1.58 Georgia,serif;overflow-wrap:anywhere}
+h2{margin:2.6rem 0 1rem;display:flex;align-items:center;gap:16px}
+h2:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,#dfbf8566,transparent)}
+#words p{margin:0 0 1.1em}
+@media(max-width:760px){
+ .spread{display:block;margin-top:24px}
+ aside{position:static;display:flex;align-items:center;gap:4%;margin-bottom:18px}
+ aside img{width:31%;margin:0}
+ .label{font-size:10px}
+ h1{font-size:clamp(26px,7vw,42px);margin:8px 0 12px}
+ .listen{gap:4px}
+ .listen a,button,select{font-size:13px;padding:8px}
+ .listen a{display:flex;align-items:center;font-size:12px}
+ .controls{justify-content:space-between;gap:3px}
+ button{min-width:44px}
+ .banner{background-size:auto,75% auto;background-position:center,right -10vw 14%}
+ .banner h1{font-size:10vw}
+ #words{font-size:var(--size,19px)}
+ h2{margin-top:28px}
+}
+.track + .track{border-top:0}
+.track span{min-width:0;overflow-wrap:anywhere}
+.track img,.track .monogram{flex-shrink:0}
+.monogram{display:grid;place-items:center;aspect-ratio:1;width:min(20%,90px);border:1px solid #dfbf8555;border-radius:4px;color:var(--gold);font:italic 1.15em Georgia,serif;background:radial-gradient(ellipse at bottom,#21453f,#0e1517)}
+.ice{background:radial-gradient(ellipse at bottom,#364967,#0e1117)}
+.ember{background:radial-gradient(ellipse at bottom,#623638,#160e11)}
+#words .answer{border-left:2px solid var(--gold);padding-left:.8em;color:var(--gold)}
+#words small{margin:0 0 .4em}
+.spread h1{overflow-wrap:anywhere}
+@media(max-width:760px){
+ aside:has(> div:only-child) h1{font-size:clamp(32px,9vw,54px)}
+ .listen{flex-wrap:wrap}
+ aside>div{min-width:0}
+}
