@@ -49,3 +49,17 @@ h2:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,#dfbf8566
  #words{font-size:var(--size,19px)}
  h2{margin-top:28px}
 }
+.track + .track{border-top:0}
+.track span{min-width:0;overflow-wrap:anywhere}
+.track img,.track .monogram{flex-shrink:0}
+.monogram{display:grid;place-items:center;aspect-ratio:1;width:min(20%,90px);border:1px solid #dfbf8555;border-radius:4px;color:var(--gold);font:italic 1.15em Georgia,serif;background:radial-gradient(ellipse at bottom,#21453f,#0e1517)}
+.ice{background:radial-gradient(ellipse at bottom,#364967,#0e1117)}
+.ember{background:radial-gradient(ellipse at bottom,#623638,#160e11)}
+#words .answer{border-left:2px solid var(--gold);padding-left:.8em;color:var(--gold)}
+#words small{margin:0 0 .4em}
+.spread h1{overflow-wrap:anywhere}
+@media(max-width:760px){
+ aside:has(> div:only-child) h1{font-size:clamp(32px,9vw,54px)}
+ .listen{flex-wrap:wrap}
+ aside>div{min-width:0}
+}
