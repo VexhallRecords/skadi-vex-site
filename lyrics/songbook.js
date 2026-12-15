@@ -8,6 +8,9 @@ if (query) {
     for (const track of tracks) {
       track.hidden = !normalize(track.textContent + ' ' + track.dataset.album + ' SKAÐI VEX').includes(term);
     }
+    for (const group of document.querySelectorAll('[data-album-group]')) {
+      group.hidden = !group.querySelector('.track:not([hidden])');
+    }
     document.querySelector('[role=status]').textContent = tracks.every(track => track.hidden)
       ? 'No match yet. Try another title or clear your search.' : '';
   }

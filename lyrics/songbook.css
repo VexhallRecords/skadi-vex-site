@@ -63,3 +63,17 @@ h2:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,#dfbf8566
  .listen{flex-wrap:wrap}
  aside>div{min-width:0}
 }
+
+.album-group{border:1px solid #9461c45c;border-radius:12px;background:linear-gradient(145deg,#1d1328,#0c0a10 65%);padding:clamp(16px,4vw,32px);margin:0 0 34px;scroll-margin-top:20px}
+.album-heading{display:flex;align-items:center;gap:clamp(14px,4vw,30px);margin-bottom:20px}
+.album-heading img{width:clamp(72px,22vw,144px);height:auto;border-radius:6px}
+.album-heading p{margin:0;color:#d5c6dc}
+.album-heading .label{color:#e8cef9}
+.album-heading h2{display:block;margin:.25em 0;font:700 clamp(23px,5vw,43px)/1.05 Georgia,serif;color:var(--paper);letter-spacing:-.025em;text-transform:none}
+.album-heading h2:after{display:none}
+.album-group .track{gap:clamp(10px,3vw,24px);font-size:clamp(17px,4vw,29px)}
+.album-track-number{flex:0 0 2.1em;color:#d4aef0;font:700 11px Arial;letter-spacing:.08em}
+.album-group .track strong{font-size:12px}
+.album-group .track:last-child{border-bottom:0;padding-bottom:3px}
+.release-note{line-height:1.35;color:#ccc2b1;font-size:13px}
+.release-note a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
