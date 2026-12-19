@@ -1,0 +1,83 @@
+[
+  {
+    "id": "i-viking-forum-ver",
+    "name": "Í Víking Förum Vér",
+    "category": "Official music videos",
+    "song": "i-viking-forum-ver",
+    "youtube": "WR0BkFhVQ7o",
+    "file": "",
+    "art": "https://i.ytimg.com/vi/WR0BkFhVQ7o/hqdefault.jpg"
+  },
+  {
+    "id": "heart-of-the-gods",
+    "name": "Heart of the Gods",
+    "category": "Official music videos",
+    "song": "heart-of-the-gods",
+    "youtube": "-IDIHkbNzpA",
+    "file": "",
+    "art": "https://i.ytimg.com/vi/-IDIHkbNzpA/hqdefault.jpg"
+  },
+  {
+    "id": "white-wolf",
+    "name": "Wolf Run · White Wolf performance",
+    "category": "Concert performances",
+    "song": "wolf-run",
+    "youtube": "",
+    "file": "/assets/white-dress.mp4",
+    "art": "/assets/white-dress-poster.webp"
+  },
+  {
+    "id": "purple-performance",
+    "name": "Heart of the Gods · Purple performance",
+    "category": "Concert performances",
+    "song": "heart-of-the-gods",
+    "youtube": "",
+    "file": "/assets/heart-purple-short.mp4",
+    "art": "/assets/heart-short-poster.webp"
+  },
+  {
+    "id": "wolf-run-short",
+    "name": "Wolf Run · The Epic",
+    "category": "Wolf Run cinematics",
+    "song": "wolf-run",
+    "youtube": "TxfiKXhEw-k",
+    "file": "",
+    "art": "https://i.ytimg.com/vi/TxfiKXhEw-k/hqdefault.jpg"
+  },
+  {
+    "id": "the-hard-part",
+    "name": "The Hard Part · Official Gym Cinematic",
+    "category": "Short films",
+    "song": "the-offering",
+    "youtube": "MKtTd4JNhRQ",
+    "file": "",
+    "art": "https://i.ytimg.com/vi/MKtTd4JNhRQ/hqdefault.jpg"
+  },
+  {
+    "id": "the-wound",
+    "name": "The Wound",
+    "category": "Official music videos",
+    "song": "the-wound",
+    "youtube": "OMf3XIGqBJI",
+    "file": "",
+    "art": "https://i.ytimg.com/vi/OMf3XIGqBJI/hqdefault.jpg"
+  },
+  {
+    "id": "alfodur",
+    "name": "Alföður",
+    "category": "Nordic visual experiences",
+    "song": "alfodur",
+    "youtube": "Y2qEE0bsg8g",
+    "file": "",
+    "art": "https://i.ytimg.com/vi/Y2qEE0bsg8g/hqdefault.jpg"
+  },
+  {
+    "id": "the-warriors-will-not-fall",
+    "name": "The Warriors Will Not Fall",
+    "category": "Concert shorts",
+    "song": "the-warriors-will-not-fall",
+    "youtube": "ReU5908mH7Q",
+    "file": "",
+    "art": "https://i.ytimg.com/vi/ReU5908mH7Q/hqdefault.jpg"
+  }
+]

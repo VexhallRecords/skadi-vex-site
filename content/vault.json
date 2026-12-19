@@ -1,0 +1,86 @@
+[
+  {
+    "name": "SKAÐI by the fire",
+    "art": "/assets/home.webp",
+    "category": "Portraits",
+    "width": 1250,
+    "height": 1250
+  },
+  {
+    "name": "The northern stage",
+    "art": "/assets/heart-stage.webp",
+    "category": "Concert artwork",
+    "width": 866,
+    "height": 1536
+  },
+  {
+    "name": "The wolf single",
+    "art": "/assets/wolf-run.webp",
+    "category": "Official covers",
+    "width": 1250,
+    "height": 1250
+  },
+  {
+    "name": "Heart of the Gods",
+    "art": "/assets/heart-of-the-gods-album.webp",
+    "category": "Official covers",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "name": "The Third Path",
+    "art": "/assets/the-third-path-cover.webp",
+    "category": "Official covers",
+    "width": 1200,
+    "height": 1200
+  },
+  {
+    "name": "The northern hall",
+    "art": "/assets/raven-hall.webp",
+    "category": "Mobile wallpapers",
+    "width": 960,
+    "height": 1706
+  },
+  {
+    "name": "The reclaimed temple",
+    "art": "/assets/temple-reclaimed.webp",
+    "category": "Mobile wallpapers",
+    "width": 960,
+    "height": 1706
+  },
+  {
+    "name": "The volcanic North",
+    "art": "/assets/skadi-volcanic-banner.webp",
+    "category": "Desktop wallpapers",
+    "width": 2000,
+    "height": 1083
+  },
+  {
+    "name": "The cabin",
+    "art": "/assets/skadi-home.webp",
+    "category": "Portraits",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "name": "The North Never Dies",
+    "art": "/assets/neon-north.webp",
+    "category": "Official posters",
+    "width": 1250,
+    "height": 1250
+  },
+  {
+    "name": "Run With the Wolves",
+    "art": "/assets/run-with-wolves.webp",
+    "category": "Official covers",
+    "width": 1250,
+    "height": 1250
+  },
+  {
+    "name": "Mountain wilderness",
+    "art": "/assets/thunder-textless.webp",
+    "category": "Nordic wilderness",
+    "width": 1800,
+    "height": 1800
+  }
+]
