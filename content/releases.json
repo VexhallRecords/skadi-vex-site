@@ -1,0 +1,546 @@
+[
+  {
+    "id": "the-hard-part-single",
+    "name": "The Hard Part",
+    "date": "2026-10-20",
+    "type": "EP",
+    "apple": "https://music.apple.com/au/album/the-hard-part-single/6821661523",
+    "tracks": [
+      {
+        "name": "The Offering",
+        "apple": "https://music.apple.com/au/album/the-offering/6821661523?i=6821661524",
+        "lyrics": "the-offering"
+      },
+      {
+        "name": "Every Rep, Every Day",
+        "apple": "https://music.apple.com/au/album/every-rep-every-day/6821661523?i=6821661525",
+        "lyrics": "every-rep-every-day"
+      },
+      {
+        "name": "VAKNAR",
+        "apple": "https://music.apple.com/au/album/vaknar/6821661523?i=6821661526",
+        "lyrics": "vaknar"
+      }
+    ],
+    "art": "/assets/the-hard-part-new.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_kTxs51dcrkLees7z4kvcBxqFSjcspAycM",
+    "description": "Three training songs built around effort and repetition. Follow The Offering into Every Rep, Every Day, then finish with VAKNAR."
+  },
+  {
+    "id": "heart-of-the-gods-single",
+    "name": "Heart of the Gods",
+    "date": "2026-12-11",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/heart-of-the-gods-single/6844310958",
+    "tracks": [
+      {
+        "name": "Heart of the Gods",
+        "apple": "https://music.apple.com/au/album/heart-of-the-gods/6844310958?i=6844310959",
+        "lyrics": "heart-of-the-gods",
+        "spotify": "https://open.spotify.com/track/2VQtpENTbmLbOwOxQNhDbo"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/1oxQQ9nm13xLpqPFzsIB6h",
+    "art": "/assets/heart-of-the-gods.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_nW6QKSYPM_24XplT5I6d-v6VcBbGJE9Co",
+    "description": "The title single introduces the voice that asks the old gods for courage on an uncertain road."
+  },
+  {
+    "id": "fenrir-unbound-single",
+    "name": "Fenrir Unbound",
+    "date": "2026-10-06",
+    "type": "EP",
+    "apple": "https://music.apple.com/au/album/fenrir-unbound-single/6819504485",
+    "tracks": [
+      {
+        "name": "Fenrir Unbound",
+        "apple": "https://music.apple.com/au/album/fenrir-unbound/6819504485?i=6819504486",
+        "lyrics": "fenrir-unbound"
+      },
+      {
+        "name": "Helheim",
+        "apple": "https://music.apple.com/au/album/helheim/6819504485?i=6819504487",
+        "lyrics": "helheim"
+      }
+    ],
+    "art": "/assets/fenrir-unbound-new.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_ngj81ClPX9iwImSZWNFC7rYTHRoj8Qaus",
+    "description": "Two songs trace different kinds of constraint. Fenrir pulls at his bonds and Helheim turns the struggle inward."
+  },
+  {
+    "id": "blod-rite-the-blod-priestess-single",
+    "name": "BLÓÐ RITE: THE BLÓÐ PRIESTESS",
+    "date": "2026-10-31",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/bl%C3%B3%C3%B0-rite-the-bl%C3%B3%C3%B0-priestess-single/6826508525",
+    "tracks": [
+      {
+        "name": "BLÓÐ RITE: THE BLÓÐ PRIESTESS",
+        "apple": "https://music.apple.com/au/album/bl%C3%B3%C3%B0-rite-the-bl%C3%B3%C3%B0-priestess/6826508525?i=6826508526",
+        "lyrics": "blod-rite",
+        "spotify": "https://open.spotify.com/track/7e9NvpT0R1Syzagw4179T4"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/5jFdAFvXwDKJf0inKJooVS",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/13/e7/8e13e766-b35d-eade-9ffb-914037a4d8ca/artwork.jpg/600x600bb.jpg",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_misu8tHeTfwIICm-F488W5scORW-gHnak",
+    "description": "A ritual song that gives the blood priestess the centre of the story."
+  },
+  {
+    "id": "when-the-gods-fall-silent",
+    "name": "When the Gods Fall Silent",
+    "date": "2026-10-02",
+    "type": "Album",
+    "apple": "https://music.apple.com/au/album/when-the-gods-fall-silent/6811555916",
+    "tracks": [
+      {
+        "name": "When I Call, You Rise",
+        "apple": "https://music.apple.com/au/album/when-i-call-you-rise/6811555916?i=6811555917",
+        "lyrics": "when-i-call-you-rise",
+        "spotify": "https://open.spotify.com/track/5UBLyTULb3JcwJiKsKy8T1"
+      },
+      {
+        "name": "Find Your Way Home",
+        "apple": "https://music.apple.com/au/album/find-your-way-home/6811555916?i=6811555918",
+        "lyrics": "find-your-way-home",
+        "spotify": "https://open.spotify.com/track/5uoofXU5AQlppbqFJGbAxe"
+      },
+      {
+        "name": "Faith in Your Blood",
+        "apple": "https://music.apple.com/au/album/faith-in-your-blood/6811555916?i=6811555919",
+        "lyrics": "faith-in-your-blood",
+        "spotify": "https://open.spotify.com/track/6w0w0VBN80RaC3oBv8NCho"
+      },
+      {
+        "name": "Carry the Mountain",
+        "apple": "https://music.apple.com/au/album/carry-the-mountain/6811555916?i=6811555920",
+        "lyrics": "carry-the-mountain",
+        "spotify": "https://open.spotify.com/track/3Tzt7PvLttpsYqoVfafLJw"
+      },
+      {
+        "name": "Honour the Flame",
+        "apple": "https://music.apple.com/au/album/honour-the-flame/6811555916?i=6811555921",
+        "lyrics": "honour-the-flame",
+        "spotify": "https://open.spotify.com/track/1mChHsVJLog8z68EBKc6SX"
+      },
+      {
+        "name": "Until the Last Drum",
+        "apple": "https://music.apple.com/au/album/until-the-last-drum/6811555916?i=6811555922",
+        "lyrics": null,
+        "spotify": "https://open.spotify.com/track/524BOMXhpm6kOKcZHmxVsk"
+      },
+      {
+        "name": "Choose Your Life",
+        "apple": "https://music.apple.com/au/album/choose-your-life/6811555916?i=6811555923",
+        "lyrics": "choose-your-life",
+        "spotify": "https://open.spotify.com/track/2KYv9uZfX8igT081YvgmaW"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/45SbLxiRggEwzXDUJALkBx",
+    "art": "/assets/when-gods-fall-silent-new.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_nDFcRLxtzon7Y2BwHKLrkOKzv9_dt1QKY",
+    "description": "Seven songs about the work of carrying one another. The record opens with a call and response and closes with a choice."
+  },
+  {
+    "id": "the-third-path",
+    "name": "The Third Path",
+    "date": "2026-12-01",
+    "type": "Album",
+    "apple": "https://music.apple.com/au/album/the-third-path/6822315988",
+    "tracks": [
+      {
+        "name": "BLÓÐØX",
+        "apple": "https://music.apple.com/au/album/bl%C3%B3%C3%B0%C3%B8x/6822315988?i=6822315989",
+        "lyrics": "blodox",
+        "spotify": "https://open.spotify.com/track/6MoDfzLyqDwhhtYw9GzUzF"
+      },
+      {
+        "name": "Chains Without Iron",
+        "apple": "https://music.apple.com/au/album/chains-without-iron/6822315988?i=6822315990",
+        "lyrics": "chains-without-iron",
+        "spotify": "https://open.spotify.com/track/2IsQqlXNG1pq2u5MBTrHqV"
+      },
+      {
+        "name": "Heimdall’s Bridge",
+        "apple": "https://music.apple.com/au/album/heimdalls-bridge/6822315988?i=6822315992",
+        "lyrics": "heimdalls-bridge",
+        "spotify": "https://open.spotify.com/track/0RDVvg4XNxms4bn8KkID1r"
+      },
+      {
+        "name": "The Connection",
+        "apple": "https://music.apple.com/au/album/the-connection/6822315988?i=6822315993",
+        "lyrics": "the-connection",
+        "spotify": "https://open.spotify.com/track/4i59QlEFS2FrcBn1r6zJ80"
+      },
+      {
+        "name": "REIÐI",
+        "apple": "https://music.apple.com/au/album/rei%C3%B0i/6822315988?i=6822315994",
+        "lyrics": "reidi",
+        "spotify": "https://open.spotify.com/track/7MgqceX4V4xMTERmdSCuXJ"
+      },
+      {
+        "name": "HREINSUN",
+        "apple": "https://music.apple.com/au/album/hreinsun/6822315988?i=6822315996",
+        "lyrics": null,
+        "spotify": "https://open.spotify.com/track/0Z4pJYakebOea0drlY9bNH"
+      },
+      {
+        "name": "The Third Path",
+        "apple": "https://music.apple.com/au/album/the-third-path/6822315988?i=6822315997",
+        "lyrics": "the-third-path",
+        "spotify": "https://open.spotify.com/track/4ZRoNmuhnrB49uAEClh9rT"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/1Q3X3gV151rgBSVWbrMxlu",
+    "art": "/assets/the-third-path-cover.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_mW6Mmrjng1WelPOganhfxKzAtC4C2PE1g",
+    "description": "Seven roads through conflict and connection. BLÓÐØX opens the album, Heimdall’s Bridge marks a crossing, and the title track closes the journey."
+  },
+  {
+    "id": "the-weapon-single",
+    "name": "The Weapon",
+    "date": "2026-10-16",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/the-weapon-single/6812194332",
+    "tracks": [
+      {
+        "name": "The Weapon",
+        "apple": "https://music.apple.com/au/album/the-weapon/6812194332?i=6812194333",
+        "lyrics": "vopnid"
+      }
+    ],
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/76/fc/cb76fc4a-d519-05d2-0bc8-8514459f87c6/artwork.jpg/600x600bb.jpg",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_nY6V3Nub2XaBKVlmCU9FRQ32zQgVUwvkM",
+    "description": "A standalone release built around the image of a weapon."
+  },
+  {
+    "id": "winter-nights-vetrnaetr-single",
+    "name": "Winter Nights - Vetrnætr",
+    "date": "2026-10-27",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/winter-nights-vetrn%C3%A6tr-single/6824733207",
+    "tracks": [
+      {
+        "name": "Winter Nights - Vetrnætr",
+        "apple": "https://music.apple.com/au/album/winter-nights-vetrn%C3%A6tr/6824733207?i=6824733208",
+        "lyrics": "winter-nights-vetrnaetr"
+      }
+    ],
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/6d/95/d16d95bf-6b1f-7fea-99d2-b7e507d67f88/artwork.jpg/600x600bb.jpg",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_lQZVVdU6xcd9dSo7dNfSK7Xc5LZSDjbBY",
+    "description": "The title pairs winter nights with Vetrnætr, the seasonal turning toward winter."
+  },
+  {
+    "id": "thunder-in-the-blood-single",
+    "name": "Thunder in the Blood",
+    "date": "2026-09-18",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/thunder-in-the-blood-single/6809358961",
+    "tracks": [
+      {
+        "name": "Thunder in the Blood",
+        "apple": "https://music.apple.com/au/album/thunder-in-the-blood/6809358961?i=6809358962",
+        "lyrics": null
+      }
+    ],
+    "art": "/assets/thunder-single-cover.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_kudGgu415DOFvRsut1V_K2wrlddNDdK5M",
+    "description": "The early single that shares its name with the September album."
+  },
+  {
+    "id": "odins-vex-single",
+    "name": "Odin’s Vex",
+    "date": "2026-11-13",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/odins-vex-single/6813700806",
+    "tracks": [
+      {
+        "name": "Odin’s Vex",
+        "apple": "https://music.apple.com/au/album/odins-vex/6813700806?i=6813700807",
+        "lyrics": "odins-vex",
+        "spotify": "https://open.spotify.com/track/3yvWbtP8ooGL7Lur0FWxBB"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/7dCqoOc4faWqcD6tb3DzVo",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/c3/4a/7bc34a02-65d7-1b66-6563-2e34cdc524b0/artwork.jpg/600x600bb.jpg",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_mpyOjnXBsdv5RJ5B1amXdSYoRLKrHaCgU",
+    "description": "A song in the shadow of the Allfather. Follow the ravens from the lyric sheet into the Codex."
+  },
+  {
+    "id": "bridge-beneath-my-feet-single",
+    "name": "Bridge Beneath My Feet",
+    "date": "2026-11-20",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/bridge-beneath-my-feet-single/6818933951",
+    "tracks": [
+      {
+        "name": "Bridge Beneath My Feet",
+        "apple": "https://music.apple.com/au/album/bridge-beneath-my-feet/6818933951?i=6818933952",
+        "lyrics": "bridge-beneath-my-feet",
+        "spotify": "https://open.spotify.com/track/17OJ4BpIO8qUvRRHCSxP4W"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/2VQVZxihQvKEHfCbOShgvw",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/ab/cf/bbabcf0a-1a63-210d-1ae3-962e9d9fb1ff/artwork.jpg/600x600bb.jpg",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_mzGdxdQb_BSR2Gr5jY8o7wGflZkqoBEPU",
+    "description": "A crossing becomes the central image of this November single."
+  },
+  {
+    "id": "heart-of-the-gods",
+    "name": "Heart of the Gods",
+    "date": "2026-12-18",
+    "type": "Album",
+    "apple": "https://music.apple.com/au/album/heart-of-the-gods/6846418323",
+    "tracks": [
+      {
+        "name": "Heart of the Gods",
+        "apple": "https://music.apple.com/au/album/heart-of-the-gods/6846418323?i=6846418324",
+        "lyrics": "heart-of-the-gods",
+        "spotify": "https://open.spotify.com/track/6bA7HqHnove5e0pWu2nV5L"
+      },
+      {
+        "name": "I Command the Vikings",
+        "apple": "https://music.apple.com/au/album/i-command-the-vikings/6846418323?i=6846418325",
+        "lyrics": "i-command-the-vikings",
+        "spotify": "https://open.spotify.com/track/4m6Z11hMheV6iBJ0CDa3Nh"
+      },
+      {
+        "name": "Í Víking Förum Vér",
+        "apple": "https://music.apple.com/au/album/%C3%AD-v%C3%ADking-f%C3%B6rum-v%C3%A9r/6846418323?i=6846418327",
+        "lyrics": "i-viking-forum-ver",
+        "spotify": "https://open.spotify.com/track/0QQHFJey1q1TdU3AH5eK82"
+      },
+      {
+        "name": "Viking Clans",
+        "apple": "https://music.apple.com/au/album/viking-clans/6846418323?i=6846418328",
+        "lyrics": "viking-clans",
+        "spotify": "https://open.spotify.com/track/7yyNuTZhnGq4zapbJrifla"
+      },
+      {
+        "name": "The Warriors Will Not Fall",
+        "apple": "https://music.apple.com/au/album/the-warriors-will-not-fall/6846418323?i=6846418329",
+        "lyrics": "the-warriors-will-not-fall",
+        "spotify": "https://open.spotify.com/track/3yFRtAD3hHAJosxZuAg7Yc"
+      },
+      {
+        "name": "Spirit of the Village",
+        "apple": "https://music.apple.com/au/album/spirit-of-the-village/6846418323?i=6846418330",
+        "lyrics": "spirit-of-the-village",
+        "spotify": "https://open.spotify.com/track/6dYysHnTTuTVVU2GtCzITN"
+      },
+      {
+        "name": "Wolf Gods Roar",
+        "apple": "https://music.apple.com/au/album/wolf-gods-roar/6846418323?i=6846418331",
+        "lyrics": "wolf-gods-roar",
+        "spotify": "https://open.spotify.com/track/3zCRYHrsWr7wBH4QaRO4Sm"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/4uasZKEWLYJZca9sG1ic9d",
+    "art": "/assets/heart-of-the-gods-album.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_lVyleS5a1Cqi3_-k3poqAsFgUUWy7mLjE",
+    "description": "Seven Nordic anthems move from a solitary appeal to the gods into the shared voices of Viking Clans and Spirit of the Village."
+  },
+  {
+    "id": "ragnarok-is-here-single",
+    "name": "RAGNARÖK IS HERE",
+    "date": "2026-11-15",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/ragnar%C3%B6k-is-here-single/6832838354",
+    "tracks": [
+      {
+        "name": "RAGNARÖK IS HERE",
+        "apple": "https://music.apple.com/au/album/ragnar%C3%B6k-is-here/6832838354?i=6832838355",
+        "lyrics": "ragnarok-is-here",
+        "spotify": "https://open.spotify.com/track/15hBpBoi61VGTT9P682kjv"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/2gNJRGlV5UYE2VAUGLt77w",
+    "art": "/assets/ragnarok.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_lfJfb-I7xhSqQdRM-L4GBMbL-Gc39QTFU",
+    "description": "An end-of-the-world title that leads into the Codex account of destruction and renewal."
+  },
+  {
+    "id": "we-believe-in-you-single",
+    "name": "We Believe In You",
+    "date": "2026-12-11",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/we-believe-in-you-single/6824363883",
+    "tracks": [
+      {
+        "name": "We Believe In You",
+        "apple": "https://music.apple.com/au/album/we-believe-in-you/6824363883?i=6824363884",
+        "lyrics": "we-believe-in-you",
+        "spotify": "https://open.spotify.com/track/2eEB88KY0Sq1lcy3s6nZyq"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/12o3U35Xi2BY1isfMPWR9s",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/2f/f9/fc2ff9fe-3159-4316-fa11-ff843d25e603/artwork.jpg/600x600bb.jpg",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_nlx2r5TuPcSGfo8jEA-uCqtl9nLI8wBXM",
+    "description": "A winter message of encouragement, with the words collected in the official Songbook."
+  },
+  {
+    "id": "fire-beneath-the-pain-single",
+    "name": "Fire Beneath the Pain",
+    "date": "2026-10-12",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/fire-beneath-the-pain-single/6821623982",
+    "tracks": [
+      {
+        "name": "Fire Beneath the Pain",
+        "apple": "https://music.apple.com/au/album/fire-beneath-the-pain/6821623982?i=6821623983",
+        "lyrics": "fire-beneath-the-pain"
+      }
+    ],
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/d0/f8/29d0f8d1-1fb1-15dd-79be-069218d89576/artwork.jpg/600x600bb.jpg",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_lb0DO1HorXdDK0S2-aIa42zDUmKLry-cU",
+    "description": "A training single about meeting pain with determination."
+  },
+  {
+    "id": "wolf-run-single",
+    "name": "Wolf Run",
+    "date": "2026-11-24",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/wolf-run-single/6837836215",
+    "tracks": [
+      {
+        "name": "Wolf Run",
+        "apple": "https://music.apple.com/au/album/wolf-run/6837836215?i=6837836216",
+        "lyrics": "wolf-run",
+        "spotify": "https://open.spotify.com/track/6ykOahxmm3PX6VEhdRdzoF"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/2zWkb5cXHD8lpOT4mPmYHj",
+    "art": "/assets/wolf-run.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_lL7qSVkCfz4dDnm9XL7uIoDl0X3wSLPNs",
+    "description": "The call of the pack runs through this November single, the white-dress performance and the Run With the Wolves campaign."
+  },
+  {
+    "id": "thunder-in-the-blood",
+    "name": "Thunder in the Blood",
+    "date": "2026-09-25",
+    "type": "Album",
+    "apple": "https://music.apple.com/au/album/thunder-in-the-blood/6809749815",
+    "tracks": [
+      {
+        "name": "The Gathering",
+        "apple": "https://music.apple.com/au/album/the-gathering/6809749815?i=6809749816",
+        "lyrics": null,
+        "spotify": "https://open.spotify.com/track/3Y4GXhOr4sEHDoXVGYFobr"
+      },
+      {
+        "name": "Thunder in the Blood",
+        "apple": "https://music.apple.com/au/album/thunder-in-the-blood/6809749815?i=6809749819",
+        "lyrics": null,
+        "spotify": "https://open.spotify.com/track/3nMjez9MDNiNYkk43C7jAd"
+      },
+      {
+        "name": "We Came for War",
+        "apple": "https://music.apple.com/au/album/we-came-for-war/6809749815?i=6809749820",
+        "lyrics": null,
+        "spotify": "https://open.spotify.com/track/3fPq5l5BzKpBgzCptqFcs2"
+      },
+      {
+        "name": "No One Commands Me",
+        "apple": "https://music.apple.com/au/album/no-one-commands-me/6809749815?i=6809749822",
+        "lyrics": null,
+        "spotify": "https://open.spotify.com/track/1jo6NYz6jpeaBtkVssw3H4"
+      },
+      {
+        "name": "Blóðið man",
+        "apple": "https://music.apple.com/au/album/bl%C3%B3%C3%B0i%C3%B0-man/6809749815?i=6809749827",
+        "lyrics": null,
+        "spotify": "https://open.spotify.com/track/7MtYbFHyIK8hpobxDPrMCe"
+      },
+      {
+        "name": "Hear Us Now",
+        "apple": "https://music.apple.com/au/album/hear-us-now/6809749815?i=6809750014",
+        "lyrics": null,
+        "spotify": "https://open.spotify.com/track/4vo8WHYGNE3KKhIdQUkjKG"
+      },
+      {
+        "name": "The Ones We Carry",
+        "apple": "https://music.apple.com/au/album/the-ones-we-carry/6809749815?i=6809750023",
+        "lyrics": null,
+        "spotify": "https://open.spotify.com/track/0iWUTlSrh2dWI110F1skXE"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/3v1QBuiBx9OwHoPKU3rTjr",
+    "art": "/assets/thunder-in-the-blood-cover.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_lLh2AE4uCFtg5qA_U2ikEevT4R68Kz3S4",
+    "description": "The September album runs from The Gathering to The Ones We Carry. Its title track also has a separate single edition."
+  },
+  {
+    "id": "the-gods-within",
+    "name": "The Gods Within",
+    "date": "2026-09-27",
+    "type": "Album",
+    "apple": "https://music.apple.com/au/album/the-gods-within/6811280251",
+    "tracks": [
+      {
+        "name": "The Hunt Is Mine",
+        "apple": "https://music.apple.com/au/album/the-hunt-is-mine/6811280251?i=6811280252",
+        "lyrics": "the-hunt-is-mine",
+        "spotify": "https://open.spotify.com/track/4pAN4k8804zLhdYHQEDpxk"
+      },
+      {
+        "name": "Rótin Rís",
+        "apple": "https://music.apple.com/au/album/r%C3%B3tin-r%C3%ADs/6811280251?i=6811280253",
+        "lyrics": "rotin-ris",
+        "spotify": "https://open.spotify.com/track/3yHzctCgG7Egq7N7so6Vus"
+      },
+      {
+        "name": "Alföður",
+        "apple": "https://music.apple.com/au/album/alf%C3%B6%C3%B0ur/6811280251?i=6811280254",
+        "lyrics": "alfodur",
+        "spotify": "https://open.spotify.com/track/0ghPdf373cKIjfSoVjSosn"
+      },
+      {
+        "name": "The Shame Was Never Yours",
+        "apple": "https://music.apple.com/au/album/the-shame-was-never-yours/6811280251?i=6811280255",
+        "lyrics": "the-shame-was-never-yours",
+        "spotify": "https://open.spotify.com/track/5BmIn0hl54gJRGfoir3vFX"
+      },
+      {
+        "name": "Take Back the Temple",
+        "apple": "https://music.apple.com/au/album/take-back-the-temple/6811280251?i=6811280256",
+        "lyrics": "take-back-the-temple",
+        "spotify": "https://open.spotify.com/track/7o5SqO16SRJ9MlWKPIKeio"
+      },
+      {
+        "name": "The Wild Calls My Name",
+        "apple": "https://music.apple.com/au/album/the-wild-calls-my-name/6811280251?i=6811280257",
+        "lyrics": "the-wild-calls-my-name",
+        "spotify": "https://open.spotify.com/track/6cYmVGyQvkpRoBOGrgbuSH"
+      },
+      {
+        "name": "Cross Over",
+        "apple": "https://music.apple.com/au/album/cross-over/6811280251?i=6811280258",
+        "lyrics": "cross-over",
+        "spotify": "https://open.spotify.com/track/0DJHqEiv0CqIt979I2FqLk"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/2oK14dag7Ce8OG4yYss7QP",
+    "art": "/assets/gods-within-cover.webp",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_lcA075mO-BvrakvqRd3AJZt6qHHvB6riM",
+    "description": "The Hunt Is Mine opens this seven-song record. Its path winds through roots, wilderness and the closing crossing."
+  },
+  {
+    "id": "the-wound-single",
+    "name": "The Wound",
+    "date": "2026-10-30",
+    "type": "Single",
+    "apple": "https://music.apple.com/au/album/the-wound-single/6813353510",
+    "tracks": [
+      {
+        "name": "The Wound",
+        "apple": "https://music.apple.com/au/album/the-wound/6813353510?i=6813353511",
+        "lyrics": "the-wound",
+        "spotify": "https://open.spotify.com/track/7dUV3v2SsUdJizD5y5XHVi"
+      }
+    ],
+    "spotify": "https://open.spotify.com/album/0zftD1RkGki6V29i8ACHBO",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/0f/cf/430fcfeb-cf98-7d98-96b5-9ba54230b52f/artwork.jpg/600x600bb.jpg",
+    "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_mdaloIxaQ7g581EC9MtxjYHbkjGGD3RFM",
+    "description": "The official cinematic and the lyric sheet offer two ways into this October single."
+  }
+]

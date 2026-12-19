@@ -1,0 +1,104 @@
+:root{--n-bg:#090a0d;--n-panel:#141519;--n-paper:#f5f0e7;--n-gold:#dfc08a;--n-muted:#c2b9a9;--n-line:#393431}
+.north-page{margin:0;background:var(--n-bg);color:var(--n-paper);font:16px/1.65 Arial,Helvetica,sans-serif;color-scheme:dark}
+.north-page *,.north-head *,.north-foot *{box-sizing:border-box}
+.north-page a,.north-extras a{color:var(--n-gold);text-underline-offset:.23em}
+.north-head,.north-foot{box-sizing:border-box;position:relative;z-index:30;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding:16px 5%;color:var(--n-paper);background:#0b0c0f;border-block:1px solid var(--n-line);font:700 .75rem/1.5 Arial,sans-serif;letter-spacing:.075em}
+.north-head{position:sticky;top:0;overflow:visible}
+.home-north{position:fixed;inset:0 0 auto;background:#090a0df2}
+.north-head .wordmark{font:900 1.18rem/1.3 Arial,sans-serif;letter-spacing:.16em;color:var(--n-paper)}
+.north-head a,.north-head summary,.north-foot a{text-decoration:none;color:inherit}
+.wordmark b,.north-head a:hover,.north-foot a:hover,.north-head summary:hover{color:var(--n-gold)}
+.north-head nav,.north-foot nav{display:flex;gap:clamp(12px,2vw,32px);align-items:center;flex-wrap:wrap}
+.north-head details{position:relative}
+.north-head summary{cursor:pointer;list-style-position:inside}
+.north-head .drop{position:absolute;top:calc(100% + 12px);right:0;padding:12px;min-width:180px;background:#111216;border:1px solid var(--n-line);box-shadow:0 8px 32px #0008}
+.north-head .drop a{display:block;padding:10px}
+.north-head a,.north-head summary{padding-block:7px}
+.north-head .smallnav{display:none}
+.north-foot{margin:0;font-size:.76rem;line-height:1.6;padding-block:32px}
+.north-foot nav{gap:12px 22px}
+.north-wrap{width:min(90%,1250px);margin-inline:auto;padding-block:clamp(36px,6vw,92px)}
+.north-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,36%);align-items:center;gap:5%;margin-bottom:clamp(32px,6vw,72px);padding-bottom:32px;border-bottom:1px solid var(--n-line)}
+.north-hero img{width:100%;max-height:420px;object-fit:contain;display:block}
+.north-hero h1{margin:.25em 0;font:500 clamp(2.5rem,6vw,6rem)/1 Georgia,serif;letter-spacing:-.055em;overflow-wrap:anywhere;text-wrap:balance}
+.north-intro{color:var(--n-muted);font-size:clamp(1rem,1.8vw,1.22rem);max-width:58ch}
+.north-page h2,.north-extras h2{font:500 clamp(1.7rem,3vw,2.7rem)/1.12 Georgia,serif;color:var(--n-paper);margin:1.45em 0 .65em}
+.north-page h3{font:600 1.2rem/1.25 Georgia,serif;letter-spacing:0}
+.north-k{color:var(--n-gold);font:700 .72rem/1.6 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.north-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:20px}
+.north-card{display:block;padding:0 0 16px;background:var(--n-panel);border:1px solid var(--n-line);color:var(--n-paper);overflow:hidden}
+.north-card img{width:100%;aspect-ratio:1.65;object-fit:cover;display:block}
+.north-card.cover img{aspect-ratio:1;object-fit:contain;background:#0c0d0e}
+.north-card :is(h3,p){margin:13px 16px 0}.north-card a{text-decoration:none}.north-card h3 a:hover{text-decoration:underline}
+.north-card p,.north-panel p{color:var(--n-muted)}
+.north-panel{background:var(--n-panel);border:1px solid var(--n-line);padding:clamp(16px,3vw,38px);margin-block:18px}
+.north-links,.north-extras .north-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:14px 0}
+.north-links a,.north-action,.north-page button,.north-page select,.north-page input{font:inherit}
+.north-links a,.north-action{display:inline-block;padding:8px 14px;text-decoration:none;color:var(--n-gold);border:1px solid #857452;background:#131417}
+.north-page :is(input,select){max-width:100%;background:#15161a;color:var(--n-paper);border:1px solid #776c5b;padding:11px}
+.north-filter{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:end;margin:30px 0}.north-filter label{display:grid;gap:4px}
+.north-meta,.north-page figcaption{font-size:.87rem;color:var(--n-muted)}
+.north-list{padding:0;list-style:none}.north-list li{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 18px;padding:14px 0;border-bottom:1px solid var(--n-line)}
+.north-list li .north-links{margin:0}.north-prose{max-width:72ch;font-size:1.09rem}.north-prose p{margin:0 0 1.2em}
+.north-extras{margin:32px auto;width:min(90%,1000px);padding:24px;border:1px solid var(--n-line);background:var(--n-panel);line-height:1.6}
+.north-extras h2{font-size:1.65rem;letter-spacing:0;text-transform:none;margin:0 0 12px}
+.north-page [hidden],.north-head [hidden]{display:none!important}
+.north-page :focus-visible,.north-head :focus-visible,.north-foot :focus-visible{outline:3px solid var(--n-gold);outline-offset:3px}
+.north-skip{position:absolute;left:-10000px}.north-skip:focus{left:12px;top:8px;z-index:99;background:var(--n-bg);padding:10px}
+.north-page [id]{scroll-margin-top:90px}
+.north-player{position:relative;display:block;width:min(100%,880px);margin:auto;background:#000;aspect-ratio:16/9}
+.north-player :is(video,iframe,img,button){display:block;width:100%;height:100%;border:0;object-fit:contain}
+.north-player button{cursor:pointer;background:#09090c;position:relative;padding:0}
+.north-player button span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#09090deb;color:white;padding:12px 22px;border:1px solid var(--n-gold)}
+.north-map{width:100%;height:auto;background:#10151b;border:1px solid var(--n-line);display:block;margin-block:20px}
+.north-map path{fill:#554d40;stroke:#0a0b0e;stroke-width:.2;cursor:pointer}.north-map [data-confirmed]{fill:#b18a4b}.north-map path:is(:hover,.selected){fill:#e7cc94}
+.north-runes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}.north-runes article{padding:15px;background:var(--n-panel)}.north-runes strong{font-size:3rem;color:var(--n-gold);font-family:serif}
+.north-home-links{margin:25px 0}.north-home-links a{text-decoration:underline;text-underline-offset:.22em}
+@media(max-width:870px){.north-head .widenav{display:none}.north-head .smallnav{display:block}.north-head .smallnav .drop{min-width:min(75vw,270px);max-height:calc(100dvh - 78px);overflow:auto}.north-foot{align-items:flex-start}}
+@media(max-width:650px){.north-hero{grid-template-columns:1fr;gap:18px}.north-hero img{max-height:300px}.north-wrap{width:90%}.north-head{padding-block:10px}.north-extras{padding:16px}.north-list li{align-items:flex-start}.north-card img{max-height:330px}.north-head .drop{top:100%}}
+footer nav[aria-label="Explore SKAÐI"]{display:flex;flex-wrap:wrap;gap:8px 16px}
+body:has(.north-head) .controls{scroll-margin-top:75px}
+body:has(#words) .north-head{position:relative}
+.north-extras .north-links a{color:var(--n-gold)}
+/* Nordic Aurora. Static light falls on surfaces; release art retains its own palette. */
+:root{
+  --n-bg:#081321;--n-panel:#102030;--n-paper:#f2f6f8;--n-gold:#e1c18b;
+  --n-muted:#b9c9d4;--n-line:#344753;--ice:#a2d6e3;
+  --black:var(--n-bg);--white:var(--n-paper);--paper:var(--n-paper);
+  --gold:var(--n-gold);--soft:var(--n-muted);--line:#adcbd533;
+  --night-sky:radial-gradient(ellipse 70% 260px at 79% 0%,#325a632e,transparent 90%),radial-gradient(ellipse 65% 320px at 35% 0%,#28446a40,transparent 80%),linear-gradient(155deg,#102638,#091624 50%,#081321);
+}
+body,body.north-page{background-color:var(--n-bg);background-image:var(--night-sky);background-repeat:no-repeat;color:var(--n-paper)}
+.north-head,.north-head.home-north{background:linear-gradient(110deg,#081322fa,#132838fa 70%,#0a1928fa);border-bottom-color:#7194a066}
+.north-head .drop{background:#102232;border-color:#455b67}
+.north-head .wordmark b,.logo b{color:#e4c58f}
+.north-head .wordmark{white-space:nowrap}
+.north-foot,body>footer{background:#081420;color:#d1dce2;border-color:var(--n-line)}
+.north-hero{position:relative;border-color:#769aaa61}
+.north-hero:after{content:"";position:absolute;left:0;bottom:-1px;width:min(32%,190px);height:1px;background:linear-gradient(90deg,#dfc08a,#9bced8,transparent)}
+.aurora-rune{display:block;width:max-content;color:#acd7e0;font:1.35rem/1.1 Georgia,serif;margin:0 0 13px;text-shadow:0 0 11px #64b7ce66}
+.north-k,.north-head a:hover,.north-head summary:hover{color:var(--n-gold)}
+.north-card,.north-panel,.north-extras,.record,.film-feature,.film-grid figure,.north-runes article{
+  background:linear-gradient(145deg,#172d3b,#102030 58%,#0d1b29);border-color:var(--n-line)}
+.north-card.cover img,.north-player{background:#091321}
+.north-links a,.north-action,.north-page :is(input,select),.controls button,.controls select{background:#102434;color:#e4ebef}
+.north-links a{border-color:#8e8065;color:var(--n-gold)}
+.north-page .north-meta,.north-card p:not(.north-k),.north-panel p,.record p,.film-feature p:not(.eyebrow){color:var(--n-muted)}
+.north-map{background:#0b1c2d;border-color:var(--n-line)}.north-map path{fill:#38505d;stroke:#112434}
+.music,.films{background:var(--night-sky);color:var(--n-paper)}
+.films .section-head,.films h2 em{color:var(--n-gold);border-color:var(--n-line)}
+.marquee{background:#112330}
+.featured{background:linear-gradient(125deg,#26323c,#122434 58%,#0e1926)}
+.featured.heart-release,.cd-edition{background:linear-gradient(120deg,#352a43,#1c2335 52%,#0d1b2a)}
+.physical-store{background:radial-gradient(ellipse at 20% 60%,#2a2540,transparent 62%),#0b1827}
+.world-copy{background:linear-gradient(130deg,#172f3e,#0a1928)}
+.listen.section{background:linear-gradient(90deg,#091727fa,#102334e6),url('/assets/run-with-wolves.webp') center/cover}
+.controls{background:#0a1828}.banner{background-color:#102535}.album-group{border-color:var(--n-line)}
+body:has(#words) aside .listen a{color:var(--n-paper);background:#142838}
+body:has(#words) aside .listen a:first-child{background:var(--n-gold);color:#171716}
+@media(min-width:651px){
+ .hero-shade{background:linear-gradient(90deg,#0b1928 23%,#0b1928df 39%,transparent 66%),linear-gradient(0deg,#0a1726,transparent 24%)}
+}
+@media(max-width:650px){
+ .hero-shade{background:linear-gradient(0deg,#091827f5,#0a1a2b72 52%,#0a19285c),linear-gradient(90deg,#0a1a2b74,transparent)}
+}
