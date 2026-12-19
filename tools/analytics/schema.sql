@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS counts (
+ day TEXT NOT NULL, type TEXT NOT NULL, path TEXT NOT NULL, detail TEXT NOT NULL,
+ n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(day,type,path,detail)
+);

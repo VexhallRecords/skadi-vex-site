@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /content/
+Allow: /content/analytics.json
+Sitemap: https://skadivex.com/sitemap.xml
