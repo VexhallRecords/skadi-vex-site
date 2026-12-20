@@ -123,3 +123,8 @@ body:has(#words) aside .listen a:first-child{background:var(--n-gold);color:#171
   mask-image:linear-gradient(to right,transparent,#000 12%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 10%,#000 88%,transparent);
   mask-composite:intersect;
 }
+
+.codex-trail {display:flex;flex-wrap:wrap;gap:.5em;color:var(--n-muted);font-size:.85rem;margin-bottom:1.2rem}
+.codex-lead figure {margin:0}
+.codex-lead figcaption {margin-top:.45em}
+.codex-lead h1 {max-width:22ch}

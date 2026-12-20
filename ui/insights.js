@@ -41,8 +41,9 @@
     const link=event.target.closest('a[href]');if(!link)return;
     if(link.hasAttribute('download')) send('download',link.pathname);
     else{
-      const platform={'open.spotify.com':'Spotify','music.apple.com':'Apple Music','youtu.be':'YouTube','youtube.com':'YouTube','www.youtube.com':'YouTube'}[link.hostname];
+      const platform={'open.spotify.com':'Spotify','music.apple.com':'Apple Music','youtu.be':'YouTube','youtube.com':'YouTube','www.youtube.com':'YouTube','elasticstage.com':'elasticStage'}[link.hostname];
       if(platform)send('outbound',platform);
+      else if(location.pathname.startsWith('/codex/') && link.origin===location.origin && /^\/(music|lyrics|cinema)\//.test(link.pathname))send('discovery',link.pathname);
     }
   });
 })();
