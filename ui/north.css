@@ -199,7 +199,7 @@ body:has(.north-head) {color:var(--n-paper)}
 .codex-opening .north-intro {max-width:38ch;line-height:1.6;margin:1.25em 0}
 .codex-opening figure {position:relative;margin:0;isolation:isolate}
 .codex-opening figure::before {content:"";position:absolute;inset:-14% -4% 0;z-index:-1;background:radial-gradient(ellipse at 55% 52%,#347cff80,transparent 70%);pointer-events:none}
-.codex-opening img {width:100%;height:auto;display:block;border:1px solid #6985a0}
+.codex-opening img {box-sizing:content-box;width:calc(100% - 2px);height:auto;max-height:none;object-fit:contain;display:block;border:1px solid #6985a0}
 .codex-opening figcaption {margin-top:.65rem;font-size:.75rem;color:var(--n-muted)}
 #codex-entries {scroll-margin-top:6rem}
 #codex-entries .north-card {position:relative;background:linear-gradient(150deg,#101f35,#0b1525);border-color:#3a5269}
