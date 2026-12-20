@@ -1,17 +1,17 @@
 [
   {
     "name": "SKAÐI by the fire",
-    "art": "/assets/home.webp",
+    "art": "/assets/skadi-press-portrait.webp",
     "category": "Portraits",
-    "width": 1250,
-    "height": 1250
+    "width": 1254,
+    "height": 1254
   },
   {
     "name": "The northern stage",
-    "art": "/assets/heart-stage.webp",
+    "art": "/assets/skadi-stage-wide.webp",
     "category": "Concert artwork",
-    "width": 866,
-    "height": 1536
+    "width": 1400,
+    "height": 788
   },
   {
     "name": "The wolf single",
@@ -49,18 +49,18 @@
     "height": 1706
   },
   {
-    "name": "The volcanic North",
-    "art": "/assets/skadi-volcanic-banner.webp",
-    "category": "Desktop wallpapers",
-    "width": 2000,
-    "height": 1083
+    "name": "Under the northern lights",
+    "art": "/assets/skadi-aurora-portrait.webp",
+    "category": "Portraits",
+    "width": 1254,
+    "height": 1254
   },
   {
-    "name": "The cabin",
-    "art": "/assets/skadi-home.webp",
+    "name": "The cabin and the black wolf",
+    "art": "/assets/skadi-wolf-cabin.webp",
     "category": "Portraits",
-    "width": 1536,
-    "height": 1024
+    "width": 1122,
+    "height": 1402
   },
   {
     "name": "The North Never Dies",

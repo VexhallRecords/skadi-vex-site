@@ -102,3 +102,16 @@ body:has(#words) aside .listen a:first-child{background:var(--n-gold);color:#171
 @media(max-width:650px){
  .hero-shade{background:linear-gradient(0deg,#091827f5,#0a1a2b72 52%,#0a19285c),linear-gradient(90deg,#0a1a2b74,transparent)}
 }
+
+/* Nordic Blue daylight fades into the deep blue of the reading surfaces. */
+:root {
+  --n-line:#355269;
+  --night-sky:radial-gradient(ellipse 75% 26rem at 84% 0%,#247ca638,transparent 78%),radial-gradient(ellipse 62% 32rem at 18% 0%,#3157a330,transparent 82%),linear-gradient(150deg,#112a42,#0a192a 52%,#081321);
+}
+.aurora-rune {color:#b2def4;text-shadow:0 0 .65em #69b9f8}
+.codex-lead {max-width:68rem;margin:0 auto 2.5rem}
+.codex-lead h1 {margin:.2em 0;font:500 clamp(2.6rem,6vw,5.6rem)/1.05 Georgia,serif;letter-spacing:-.045em;color:var(--n-paper)}
+.codex-lead img {display:block;width:100%;height:auto;margin-top:1.4rem;border:1px solid var(--n-line)}
+.north-card img[src^="/assets/codex/"] {aspect-ratio:16/9;height:auto;max-height:none;object-fit:contain}
+.north-hero:has(img[src*="skadi-stage-"]) {grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
+@media(max-width:650px){.north-hero:has(img[src*="skadi-stage-"]){grid-template-columns:1fr}}

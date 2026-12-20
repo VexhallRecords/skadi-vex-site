@@ -95,27 +95,33 @@ POET='https://sacred-texts.com/book/the-poetic-edda'
 PROSE='https://myndir.uvic.ca/pdfs/DIS-Notes-Prose-Edda-Contents-Guide.pdf'
 HIST='https://www.vikingeskibsmuseet.dk/en/professions/education/archaeology-and-history/written-sources-for-the-viking-age'
 RUN='https://nors.ku.dk/english/research/runes/'
-RUNEART='/assets/skadi-ritual.webp'
+def codex_art(title):
+    return '/assets/codex/'+slug(title)+'.webp'
+
+def codex_hero(title, category, description, illustration):
+    return '<section class="codex-lead"><span class="north-k">'+E(category)+'</span><h1>'+E(title)+'</h1><p class="north-intro">'+E(description)+'</p><img width="1280" height="720" decoding="async" fetchpriority="high" src="'+codex_art(illustration)+'" alt="'+E(illustration+' — VEXHALL RECORDS mythology illustration')+'"></section>'
+
+RUNEART=codex_art('Elder Futhark')
 for d in D:
     cat,title,k,reading,copy=d;b,t=songs[k]
     refs=[('Poetic Edda · poems in translation',POET),('Snorri · Prose Edda in translation','https://www.gutenberg.org/cache/epub/18947/pg18947-images.html'),('University of Victoria · prose reading guide',PROSE)] if 'History' not in reading else [('Viking Ship Museum · written sources',HIST)]
-    body=hero(title,cat,reading,b['art'],'Musical companion artwork for '+b['name'])
+    body=codex_hero(title,cat,reading,title)
     body+='<div class="north-prose"><p>'+E(copy)+'</p></div><h2>Read the sources</h2>'+links(refs)
     body+='<h2>In SKAÐI’s music</h2>'+songlist([k])
     kin=sorted((x for x in D if x!=d),key=lambda x:(x[1].casefold() in copy.casefold(),x[2]==k,x[0]==cat),reverse=True)[:3]
     body+='<h2>Related entries</h2>'+links([(x[1],cdurl(x)) for x in kin]+[('Nordic Codex',COD)])
-    page(cdurl(d),title+' — Nordic Codex',copy.split('. ')[0]+'.',body,b['art'],{'@type':'Article','headline':title,'articleSection':cat,'citation':[u for _,u in refs],'publisher':{'@type':'Organization','name':'VEXHALL RECORDS'}})
+    page(cdurl(d),title+' — Nordic Codex',copy.split('. ')[0]+'.',body,codex_art(title),{'image':urljoin(BASE,codex_art(title)),'@type':'Article','headline':title,'articleSection':cat,'citation':[u for _,u in refs],'publisher':{'@type':'Organization','name':'VEXHALL RECORDS'}})
 rdesc='Read the 24 letters of the Elder Futhark, their conventional reconstructed names and the limits of what later rune poems tell us.'
-body=hero('The Elder Futhark','The runes',rdesc,RUNEART,'SKAÐI ritual artwork')
+body=codex_hero('The Elder Futhark','The runes',rdesc,'Elder Futhark')
 body+='<div class="north-prose"><p>The earliest inscriptions preserve letters. Their names are reconstructed from later Germanic evidence, including rune poems. The asterisk marks a reconstruction. Transliteration represents the letters in Latin script. Some signs have variant forms and uncertain sound values.</p><p>Viking Age Scandinavian inscriptions chiefly use the sixteen-letter Younger Futhark. Icelandic magical staves belong to later manuscript traditions. Modern divinatory readings are another layer of interpretation.</p></div><div class="north-runes">'
 for glyph,name,sound,gloss,note in records('runes.txt'):
     body+=f'<article id="{slug(name)}"><strong>{glyph}</strong><h3>*{E(name)}</h3><p>{E(sound)} · {E(gloss)}</p><small>{E(note)}</small></article>'
 body+='</div><h2>Sources</h2>'+links([('University of Copenhagen · runology',RUN),('Runes and reconstructed names · Oxford Academic','https://academic.oup.com/book/61598/chapter/538746296'),('Reasons for runes · table 9.1','https://www.diva-portal.org/smash/get/diva2%3A46857/FULLTEXT01.pdf'),('Icelandic magical staves · Gripla','https://gripla.arnastofnun.is/gripla/en/article/view/585')])+'<h2>Music companion</h2>'+songlist(['odins-vex'])+links([('Odin',COD+'odin/'),('Nordic Codex',COD)])
 page(COD+'elder-futhark/','Elder Futhark — all 24 runes',rdesc,body,RUNEART)
 desc='Follow wolves, gods and world-trees from medieval texts into the music. Each entry pairs a reading with an official SKAÐI song.'
-body=hero('The Nordic Codex','Mythology & culture',desc,'/assets/raven-hall.webp','Raven hall in SKAÐI’s visual world')+'<p class="north-prose">The Eddas preserve medieval accounts that sometimes disagree. The historical notes identify their sources. Album covers and musical companions are contemporary VEXHALL RECORDS interpretations.</p>'+search('Search the Codex',[d[0] for d in D]+['The runes'])
-body+=grid([card(cdurl(d),d[1],d[0],songs[d[2]][0]['art'],d[3],' '.join(d)) for d in D]+[card(COD+'elder-futhark/','Elder Futhark','The runes',RUNEART,'24 letters in three groups of eight.','Elder Futhark runes '+' '.join(row[1] for row in records('runes.txt')))])
-page(COD,'Nordic Codex — Norse mythology and runes',desc,body)
+body=codex_hero('The Nordic Codex','Mythology & culture',desc,'The Nine Realms')+'<p class="north-prose">The Eddas preserve medieval accounts that sometimes disagree. The historical notes identify their sources. The illustrations are original VEXHALL RECORDS interpretations.</p>'+search('Search the Codex',[d[0] for d in D]+['The runes'])
+body+=grid([card(cdurl(d),d[1],d[0],codex_art(d[1]).replace('.webp','-small.webp'),d[3],' '.join(d)) for d in D]+[card(COD+'elder-futhark/','Elder Futhark','The runes',RUNEART.replace('.webp','-small.webp'),'24 letters in three groups of eight.','Elder Futhark runes '+' '.join(row[1] for row in records('runes.txt')))])
+page(COD,'Nordic Codex — Norse mythology and runes',desc,body,codex_art('The Nine Realms'))
 # Cinema: embeds are constructed only after the visitor starts playback.
 for f in F:
     b,t=songs[f['song']]
@@ -130,8 +136,8 @@ for f in F:
     data['contentUrl' if f['file'] else 'embedUrl']=urljoin(BASE,f['file']) if f['file'] else 'https://www.youtube-nocookie.com/embed/'+f['youtube']
     page(filmurl(f),title+' — Cinema',desc,body,f['art'],data)
 desc='Watch official music videos, Wolf Run performances and Nordic short films. Every screening leads back to its recording.'
-body=hero('SKAÐI Cinema','Film & performance',desc,'/assets/heart-stage.webp','SKAÐI on the purple stage')+'<h2>Featured premiere</h2>'+links([(F[0]['name']+' · official Icelandic music video',filmurl(F[0]))])+search('Find a film',[f['category'] for f in F])+grid(card(filmurl(f),f['name'],f['category'],f['art'],search=f['name']+' '+f['song']+' '+f['category']) for f in F)
-page('/cinema/','SKAÐI Cinema — official films and performances',desc,body,'/assets/heart-stage.webp')
+body=hero('SKAÐI Cinema','Film & performance',desc,'/assets/skadi-stage-close.webp','SKAÐI singing under purple and gold stage lights')+'<h2>Featured premiere</h2>'+links([(F[0]['name']+' · official Icelandic music video',filmurl(F[0]))])+search('Find a film',[f['category'] for f in F])+grid(card(filmurl(f),f['name'],f['category'],f['art'],search=f['name']+' '+f['song']+' '+f['category']) for f in F)
+page('/cinema/','SKAÐI Cinema — official films and performances',desc,body,'/assets/skadi-stage-close.webp')
 V=read('vault')
 body=hero('The SKAÐI Vault','Artwork & wallpapers','Download original VEXHALL RECORDS artwork for your phone or desktop. Each file is offered at its native resolution.','/assets/neon-north.webp','The North Never Dies official poster')+search('Find artwork',[v['category'] for v in V])
 items=[]
@@ -139,7 +145,7 @@ for v in V:
     title=v['name'];art=v['art'];category=v['category']
     items.append(f'<article class="north-card cover" data-search="{E(title+" "+category)}" data-category="{E(category)}">{img(art,title)}<p class="north-k">{E(category)}</p><h3>{E(title)}</h3><p>{v["width"]} × {v["height"]} · WebP</p><p>'+a(art,'Preview')+' · '+a(art,'Download', 'download aria-label="Download '+E(title)+'"')+'</p></article>')
 page('/vault/','The SKAÐI Vault — official artwork and wallpapers','Free SKAÐI VEX wallpapers, portraits, posters and album covers in their original resolutions.',body+grid(items))
-body=hero('The SKAÐI Saga','Original artistic mythology','A voice rises where the pines give way to open snow. A wolf stops at the tree line. For a moment, both are listening.','/assets/wolf-run.webp','Wolf Run artwork')
+body=hero('The SKAÐI Saga','Original artistic mythology','A voice rises where the pines give way to open snow. A wolf stops at the tree line. For a moment, both are listening.','/assets/skadi-aurora-portrait.webp','SKAÐI beneath the blue light of the North')
 chapters=[
  ('Thunder in the Blood','The first drumbeat travels through the ground. One voice calls for a gathering, and another answers. By the time The Ones We Carry closes the record, the weight belongs to everyone who made the journey.','thunder-in-the-blood'),
  ('The old gods','In The Gods Within, a root takes hold and a temple waits to be reclaimed. When the Gods Fall Silent asks a harder question. When the answer from the heights falls quiet, whose voice will carry you home?','when-the-gods-fall-silent'),
@@ -154,7 +160,7 @@ pack=read('pack');world=read('world');countries={c['code']:c for c in pack['coun
 def country_note(c):
     return ' · '.join([c['achievement'],fmt(c['date']),c['source']]+c.get('cities',[])+c.get('charts',[]))
 dates=[m['date'] for m in pack['milestones']]+[c['date'] for c in pack['countries']]
-body=hero('The North Knows No Borders','The Global Pack','Follow the audience milestones across the SKAÐI VEX community. Figures are dated label snapshots.','/assets/skadi-volcanic-banner.webp','SKAÐI against a northern mountain range')
+body=hero('The North Knows No Borders','The Global Pack','Follow the audience milestones across the SKAÐI VEX community. Figures are dated label snapshots.','/assets/skadi-stage-wide.webp','The crowd gathers around SKAÐI on the runway')
 body+='<h2>Audience milestones</h2><p>Last verified figures · '+fmt(max(dates))+'</p>'+grid('<article class="north-panel"><span class="north-k">'+E(m['label'])+'</span><h3>'+E(m['value'])+'</h3><p>'+fmt(m['date'])+'<br>'+E(m['source'])+'</p></article>' for m in pack['milestones'])
 body+='<h2>Explore the atlas</h2><p>Gold marks countries with label-confirmed audience records. The base map shows geography only.</p><label for="pack-country">Explore a country</label> <select id="pack-country"><option value="">Choose a country</option>'+''.join(f'<option value="{E(code)}">{E(name)}</option>' for name,code,_ in sorted(world))+'</select><svg class="north-map" viewBox="0 0 360 176" role="img" aria-label="World map with the country selector above">'
 for name,code,path in world:
@@ -164,8 +170,8 @@ body+='</svg><p id="pack-result" aria-live="polite"></p><p class="north-meta">Ba
 for c in countries.values():body+='<p>'+E(country_note(c))+'</p>'
 page('/pack/','The Global Pack — international audience atlas','Explore the SKAÐI VEX world map and dated, label-confirmed community milestones.',body)
 bio='SKAÐI VEX is a virtual Nordic music artist released by VEXHALL RECORDS. Her catalogue brings folk-metal vocals, tribal percussion and cinematic storytelling to songs about wolves, freedom and the old gods. Wolf Run places the call of the pack at its centre. Heart of the Gods follows that solitary call into the collective voices of Viking Clans and Spirit of the Village.'
-body=hero('Media & press','VEXHALL RECORDS','Official biography, campaign artwork and listening links for editors, curators and collaborators.','/assets/skadi-portrait.webp','Official SKAÐI VEX artist portrait')+'<h2>Artist biography</h2><p class="north-prose">'+bio+'</p><h2>Press assets</h2>'+links([('Artist portrait · WebP','/assets/skadi-portrait.webp'),('Heart of the Gods · album cover','/assets/heart-of-the-gods-album.webp'),('Wolf Run · single cover','/assets/wolf-run.webp'),('Artwork library','/vault/')])+'<h2>Music and official profiles</h2>'+links([('Spotify',SP),('Apple Music',AP),*SOCIAL.items()])+links([('Verified audience milestones','/pack/'),('Music catalogue','/music/')])
-page('/press/','Official SKAÐI VEX media and press','VEXHALL RECORDS artist biography, promotional portraits, album artwork and official profiles.',body,'/assets/skadi-portrait.webp')
+body=hero('Media & press','VEXHALL RECORDS','Official biography, campaign artwork and listening links for editors, curators and collaborators.','/assets/skadi-press-portrait.webp','Official SKAÐI VEX artist portrait')+'<h2>Artist biography</h2><p class="north-prose">'+bio+'</p><h2>Press assets</h2>'+links([('Artist portrait · WebP','/assets/skadi-press-portrait.webp'),('Heart of the Gods · album cover','/assets/heart-of-the-gods-album.webp'),('Wolf Run · single cover','/assets/wolf-run.webp'),('Artwork library','/vault/')])+'<h2>Music and official profiles</h2>'+links([('Spotify',SP),('Apple Music',AP),*SOCIAL.items()])+links([('Verified audience milestones','/pack/'),('Music catalogue','/music/')])
+page('/press/','Official SKAÐI VEX media and press','VEXHALL RECORDS artist biography, promotional portraits, album artwork and official profiles.',body,'/assets/skadi-press-portrait.webp')
 # Announced projects retain the label's dates and artwork without speculative release links.
 announced=[
  ('run-with-the-wolves','Run With the Wolves','5 March 2027 · announced album','run-with-wolves.webp','Wolf Run leads the seven-song album. The published campaign track list follows.',['The SKAÐI Army','Gjallarhorn','The North Answers','Run With the Wolves','Wolf Run','Hail the Wolves','Hear SKAÐI Roar']),
@@ -220,7 +226,7 @@ for path in sorted(Path('lyrics').rglob('index.html')):
 h=Path('tools/templates/home.html').read_text()
 heart=albums['heart-of-the-gods']
 hb='<div class="buttons">'+''.join(a(url,label,'class="btn '+('gold' if i==0 else 'ghost')+'"') for i,(label,url) in enumerate(streaming(heart)) if url)+a(albumurl(heart),'Track listing','class="btn ghost"')+'</div>'
-h=h.replace('{{NAV}}',header(True)).replace('{{ALBUM_BUTTONS}}',hb).replace('{{DISCOVER_BUTTONS}}',links([('Discover your SKAÐI',MUSIC),('Spotify artist',SP),('Apple Music artist',AP),('YouTube channel',YT)]))
+h=h.replace('{{NAV}}',header(True)).replace('{{ALBUM_BUTTONS}}',hb).replace('{{DISCOVER_BUTTONS}}',links([('Discover your SKAÐI',MUSIC),('Spotify',SP),('Apple Music',AP),('YouTube channel',YT)]))
 h=h.replace('{{HEAD}}',UI+meta('/','SKAÐI VEX — official music and Nordic mythology','Explore Wolf Run, Heart of the Gods, the official songbook and the Nordic Codex.','/assets/wolf-run.webp')+schema(ARTIST)).replace('{{FOOT_LINKS}}',navlist(extras+[('Nordic Codex',COD),('The Vault','/vault/'),('Privacy','/privacy/')]))
 for id,title,*_ in announced:
     h=h.replace('<h3>'+title.upper()+'</h3>','<h3>'+a(MUSIC+id+'/',title.upper())+'</h3>')
@@ -233,5 +239,12 @@ save('index.html',h)
 body='<h1>Privacy &amp; listening insights</h1><div class="north-prose"><p>The site can count page visits, journeys between pages, artwork downloads and clicks to music platforms when aggregate measurement is enabled and you opt in. An outbound click measures interest in a recording. Playback takes place on the streaming service.</p><p>With your permission, local browser flags distinguish a returning visit from a first visit. The aggregate counter stores day, page, referring site path or action category, and count. It does not request a name or precise location. Use the control below to withdraw consent whenever measurement is available.</p><p>Embedded YouTube players connect after you press play. Album covers hosted by Apple Music and video thumbnails hosted by YouTube are fetched when displayed. The hosting and streaming services process requests under their own policies.</p></div><p id="insight-settings" hidden><button class="north-action" type="button">Allow aggregate measurement</button></p>'
 page('/privacy/','Privacy and listening insights','How anonymous listening-discovery measurements and optional browser storage work on the SKAÐI VEX website.',body)
 urls=sorted('/'+str(p.parent).strip('.')+('/' if p.parent!=Path('.') else '') for p in Path('.').rglob('index.html') if not any(x.startswith('.') or x=='tools' for x in p.parts))
-save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+BASE+u+'</loc></url>' for u in urls)+'</urlset>\n')
+def sitemap_entry(url):
+    illustration = ''
+    if url.startswith(COD) and url != COD:
+        artwork = '/assets/codex/'+url.strip('/').split('/')[-1]+'.webp'
+        illustration = '<image:image><image:loc>'+BASE+artwork+'</image:loc></image:image>'
+    return '<url><loc>'+BASE+url+'</loc>'+illustration+'</url>'
+
+save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+''.join(sitemap_entry(u) for u in urls)+'</urlset>\n')
 save('robots.txt','User-agent: *\nAllow: /\nDisallow: /tools/\nDisallow: /content/\nAllow: /content/analytics.json\nSitemap: '+BASE+'/sitemap.xml\n')
