@@ -148,8 +148,15 @@ body+='</div><h2>Sources</h2>'+links([('University of Copenhagen · runology',RU
 body+=links([('Reading the Viking Age',COD+'reading-the-viking-age/'),('Fate and destiny',COD+'fate-and-destiny/')])
 page(COD+'elder-futhark/',rtitle,rdesc,body,RUNEART,codex_article('Elder Futhark','Runes',[('Runology',RUN)]))
 desc='Explore Norse gods and goddesses, wolves, the Nine Realms and runes through medieval texts, historical evidence and original Nordic illustrations.'
-body=codex_hero('Norse mythology: gods, wolves and worlds','The Nordic Codex',desc,'The Nine Realms')+'<h2>Reading Norse mythology</h2><p class="north-prose">New to the Eddas? Start with '+a(COD+'thor/','Thor and his hammer')+' for a story, '+a(COD+'the-nine-realms/','the Nine Realms')+' for a map of the names, or '+a(COD+'reading-the-viking-age/','the evidence for Viking life')+' for a historian’s approach.</p><p class="north-prose">The Eddas preserve medieval accounts that sometimes disagree. The historical notes identify their sources. The illustrations are original VEXHALL RECORDS interpretations.</p>'+search('Search the Codex',[d[0] for d in D]+['The runes'])
+body=('<section class="codex-opening"><div><p class="north-k">The Old Stories of the North</p>'
+      '<h1>Norse mythology: gods, wolves and worlds</h1>'
+      '<p class="north-intro">Meet the gods, wolves and worlds of Norse mythology, then hear the music they inspired.</p>'
+      '<a class="btn gold" href="#codex-entries">Explore the Codex <span aria-hidden="true">↓</span></a></div>'
+      '<figure><img src="/assets/codex/the-nine-realms.webp" srcset="/assets/codex/the-nine-realms-small.webp 400w, /assets/codex/the-nine-realms.webp 1280w" sizes="(max-width: 720px) 90vw, 48vw" width="1280" height="720" fetchpriority="high" alt="'
+      +E(guides['The Nine Realms'][4])+'"><figcaption>The Nine Realms · VEXHALL RECORDS illustration</figcaption></figure></section>')
+body+='<section id="codex-entries"><h2>Reading Norse mythology</h2><p class="north-prose">New to the Eddas? Start with '+a(COD+'thor/','Thor and his hammer')+' for a story, '+a(COD+'the-nine-realms/','the Nine Realms')+' for a map of the names, or '+a(COD+'reading-the-viking-age/','the evidence for Viking life')+' for a historian’s approach.</p><p class="north-prose">The Eddas preserve medieval accounts that sometimes disagree. The historical notes identify their sources. The illustrations are original VEXHALL RECORDS interpretations.</p>'+search('Search the Codex',[d[0] for d in D]+['The runes'])
 body+=grid([card(cdurl(d),d[1],d[0],codex_art(d[1]).replace('.webp','-small.webp'),d[3],' '.join([*d,*guides[d[1]][:2]])) for d in D]+[card(COD+'elder-futhark/','Elder Futhark','The runes',RUNEART.replace('.webp','-small.webp'),'24 letters in three groups of eight.','Elder Futhark runes '+' '.join(row[1] for row in records('runes.txt')))])
+body+='</section>'
 page(COD,'Norse mythology: gods, wolves, runes and the Nine Realms',desc,body,codex_art('The Nine Realms'))
 # Cinema: embeds are constructed only after the visitor starts playback.
 for f in F:
