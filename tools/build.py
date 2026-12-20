@@ -25,12 +25,12 @@ def a(url,label,attrs=''):
 def links(pairs):return '<div class="north-links">'+''.join(a(url,label) for label,url in pairs if url)+'</div>'
 def img(src,alt,lazy=True):return f'<img src="{E(src)}" alt="{E(alt)}"'+(' loading="lazy"' if lazy else '')+' decoding="async">'
 def schema(d):return '<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org',**d},ensure_ascii=False).replace('<','\\u003c')+'</script>'
-nav=[('Home','/'),('Music','/music/'),('Sing along','/lyrics/'),('Cinema','/cinema/'),('Nordic Codex','/codex/'),('Global Pack','/pack/'),('The Vault','/vault/'),('Shop','/#shop'),('Listen','/#listen')]
+nav=[('Home','/'),('Music','/music/'),('Sing along','/lyrics/'),('Cinema','/cinema/'),('Nordic Codex','/codex/'),('Global Pack','/pack/'),('Shop','/#shop'),('Listen','/#listen')]
 extras=[('The SKAÐI Saga','/saga/'),('Media & press','/press/')]
 def navlist(items):return ''.join(a(url,name.upper()) for name,url in items)
 def dropdown(label,items):return f'<details><summary>{label}</summary><div class="drop">{navlist(items)}</div></details>'
 def header(home=False):
-    return '<header class="north-head'+(' home-north' if home else '')+'"><a class="wordmark" href="/">SKAÐI <b>VEX</b></a><nav aria-label="Main" class="widenav">'+navlist(nav[:4])+dropdown('EXPLORE',nav[4:7]+extras+[('Wolf Run performance','/#films'),('The North','/#world')])+navlist(nav[7:])+'</nav><nav aria-label="Mobile main" class="smallnav">'+dropdown('MENU',nav+extras)+'</nav></header>'
+    return '<header class="north-head'+(' home-north' if home else '')+'"><a class="wordmark" href="/">SKAÐI <b>VEX</b></a><nav aria-label="Main" class="widenav">'+navlist(nav[:4])+dropdown('EXPLORE',nav[4:6]+extras+[('Wolf Run performance','/#films'),('The North','/#world')])+navlist(nav[6:])+'</nav><nav aria-label="Mobile main" class="smallnav">'+dropdown('MENU',nav+extras)+'</nav></header>'
 FOOT='<footer class="north-foot"><span>SKAÐI VEX · VEXHALL RECORDS</span><nav aria-label="Footer">'+navlist(extras+[('Official Physical Music Store','https://elasticstage.com/skadivex'),('Privacy','/privacy/')])+'</nav></footer>'
 UI='<link rel="stylesheet" href="/ui/north.css"><script defer src="/ui/north.js"></script><script defer src="/ui/insights.js"></script>'
 def meta(url,title,desc,art,kind='website'):
@@ -138,13 +138,8 @@ for f in F:
 desc='Watch official music videos, Wolf Run performances and Nordic short films. Every screening leads back to its recording.'
 body=hero('SKAÐI Cinema','Film & performance',desc,'/assets/skadi-stage-close.webp','SKAÐI singing under purple and gold stage lights')+'<h2>Featured premiere</h2>'+links([(F[0]['name']+' · official Icelandic music video',filmurl(F[0]))])+search('Find a film',[f['category'] for f in F])+grid(card(filmurl(f),f['name'],f['category'],f['art'],search=f['name']+' '+f['song']+' '+f['category']) for f in F)
 page('/cinema/','SKAÐI Cinema — official films and performances',desc,body,'/assets/skadi-stage-close.webp')
-V=read('vault')
-body=hero('The SKAÐI Vault','Artwork & wallpapers','Download original VEXHALL RECORDS artwork for your phone or desktop. Each file is offered at its native resolution.','/assets/neon-north.webp','The North Never Dies official poster')+search('Find artwork',[v['category'] for v in V])
-items=[]
-for v in V:
-    title=v['name'];art=v['art'];category=v['category']
-    items.append(f'<article class="north-card cover" data-search="{E(title+" "+category)}" data-category="{E(category)}">{img(art,title)}<p class="north-k">{E(category)}</p><h3>{E(title)}</h3><p>{v["width"]} × {v["height"]} · WebP</p><p>'+a(art,'Preview')+' · '+a(art,'Download', 'download aria-label="Download '+E(title)+'"')+'</p></article>')
-page('/vault/','The SKAÐI Vault — official artwork and wallpapers','Free SKAÐI VEX wallpapers, portraits, posters and album covers in their original resolutions.',body+grid(items))
+# Park the public library while preserving its source catalogue and old bookmarks.
+save('vault/index.html', '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/"><title>SKAÐI VEX</title></head><body><a href="/">Continue to SKAÐI VEX</a></body></html>\n')
 body=hero('The SKAÐI Saga','Original artistic mythology','A voice rises where the pines give way to open snow. A wolf stops at the tree line. For a moment, both are listening.','/assets/skadi-aurora-portrait.webp','SKAÐI beneath the blue light of the North')
 chapters=[
  ('Thunder in the Blood','The first drumbeat travels through the ground. One voice calls for a gathering, and another answers. By the time The Ones We Carry closes the record, the weight belongs to everyone who made the journey.','thunder-in-the-blood'),
@@ -170,7 +165,7 @@ body+='</svg><p id="pack-result" aria-live="polite"></p><p class="north-meta">Ba
 for c in countries.values():body+='<p>'+E(country_note(c))+'</p>'
 page('/pack/','The Global Pack — international audience atlas','Explore the SKAÐI VEX world map and dated, label-confirmed community milestones.',body)
 bio='SKAÐI VEX is a virtual Nordic music artist released by VEXHALL RECORDS. Her catalogue brings folk-metal vocals, tribal percussion and cinematic storytelling to songs about wolves, freedom and the old gods. Wolf Run places the call of the pack at its centre. Heart of the Gods follows that solitary call into the collective voices of Viking Clans and Spirit of the Village.'
-body=hero('Media & press','VEXHALL RECORDS','Official biography, campaign artwork and listening links for editors, curators and collaborators.','/assets/skadi-press-portrait.webp','Official SKAÐI VEX artist portrait')+'<h2>Artist biography</h2><p class="north-prose">'+bio+'</p><h2>Press assets</h2>'+links([('Artist portrait · WebP','/assets/skadi-press-portrait.webp'),('Heart of the Gods · album cover','/assets/heart-of-the-gods-album.webp'),('Wolf Run · single cover','/assets/wolf-run.webp'),('Artwork library','/vault/')])+'<h2>Music and official profiles</h2>'+links([('Spotify',SP),('Apple Music',AP),*SOCIAL.items()])+links([('Verified audience milestones','/pack/'),('Music catalogue','/music/')])
+body=hero('Media & press','VEXHALL RECORDS','Official biography, campaign artwork and listening links for editors, curators and collaborators.','/assets/skadi-press-portrait.webp','Official SKAÐI VEX artist portrait')+'<h2>Artist biography</h2><p class="north-prose">'+bio+'</p><h2>Press assets</h2>'+links([('Artist portrait · WebP','/assets/skadi-press-portrait.webp'),('Heart of the Gods · album cover','/assets/heart-of-the-gods-album.webp'),('Wolf Run · single cover','/assets/wolf-run.webp')])+'<h2>Music and official profiles</h2>'+links([('Spotify',SP),('Apple Music',AP),*SOCIAL.items()])+links([('Verified audience milestones','/pack/'),('Music catalogue','/music/')])
 page('/press/','Official SKAÐI VEX media and press','VEXHALL RECORDS artist biography, promotional portraits, album artwork and official profiles.',body,'/assets/skadi-press-portrait.webp')
 # Announced projects retain the label's dates and artwork without speculative release links.
 announced=[
@@ -227,7 +222,7 @@ h=Path('tools/templates/home.html').read_text()
 heart=albums['heart-of-the-gods']
 hb='<div class="buttons">'+''.join(a(url,label,'class="btn '+('gold' if i==0 else 'ghost')+'"') for i,(label,url) in enumerate(streaming(heart)) if url)+a(albumurl(heart),'Track listing','class="btn ghost"')+'</div>'
 h=h.replace('{{NAV}}',header(True)).replace('{{ALBUM_BUTTONS}}',hb).replace('{{DISCOVER_BUTTONS}}',links([('Discover your SKAÐI',MUSIC),('Spotify',SP),('Apple Music',AP),('YouTube channel',YT)]))
-h=h.replace('{{HEAD}}',UI+meta('/','SKAÐI VEX — official music and Nordic mythology','Explore Wolf Run, Heart of the Gods, the official songbook and the Nordic Codex.','/assets/wolf-run.webp')+schema(ARTIST)).replace('{{FOOT_LINKS}}',navlist(extras+[('Nordic Codex',COD),('The Vault','/vault/'),('Privacy','/privacy/')]))
+h=h.replace('{{HEAD}}',UI+meta('/','SKAÐI VEX — official music and Nordic mythology','Explore Wolf Run, Heart of the Gods, the official songbook and the Nordic Codex.','/assets/wolf-run.webp')+schema(ARTIST)).replace('{{FOOT_LINKS}}',navlist(extras+[('Nordic Codex',COD),('Privacy','/privacy/')]))
 for id,title,*_ in announced:
     h=h.replace('<h3>'+title.upper()+'</h3>','<h3>'+a(MUSIC+id+'/',title.upper())+'</h3>')
 for id,old in [('when-the-gods-fall-silent','When the Gods Fall Silent'),('the-hard-part-single','The Hard Part'),('thunder-in-the-blood','Thunder in the Blood'),('fenrir-unbound-single','Fenrir Unbound')]:
@@ -238,7 +233,7 @@ for service,key in [('google','google-site-verification'),('bing','msvalidate.01
 save('index.html',h)
 body='<h1>Privacy &amp; listening insights</h1><div class="north-prose"><p>The site can count page visits, journeys between pages, artwork downloads and clicks to music platforms when aggregate measurement is enabled and you opt in. An outbound click measures interest in a recording. Playback takes place on the streaming service.</p><p>With your permission, local browser flags distinguish a returning visit from a first visit. The aggregate counter stores day, page, referring site path or action category, and count. It does not request a name or precise location. Use the control below to withdraw consent whenever measurement is available.</p><p>Embedded YouTube players connect after you press play. Album covers hosted by Apple Music and video thumbnails hosted by YouTube are fetched when displayed. The hosting and streaming services process requests under their own policies.</p></div><p id="insight-settings" hidden><button class="north-action" type="button">Allow aggregate measurement</button></p>'
 page('/privacy/','Privacy and listening insights','How anonymous listening-discovery measurements and optional browser storage work on the SKAÐI VEX website.',body)
-urls=sorted('/'+str(p.parent).strip('.')+('/' if p.parent!=Path('.') else '') for p in Path('.').rglob('index.html') if not any(x.startswith('.') or x=='tools' for x in p.parts))
+urls=sorted('/'+str(p.parent).strip('.')+('/' if p.parent!=Path('.') else '') for p in Path('.').rglob('index.html') if p.parent != Path('vault') and not any(x.startswith('.') or x=='tools' for x in p.parts))
 def sitemap_entry(url):
     illustration = ''
     if url.startswith(COD) and url != COD:

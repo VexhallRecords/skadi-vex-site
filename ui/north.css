@@ -115,3 +115,11 @@ body:has(#words) aside .listen a:first-child{background:var(--n-gold);color:#171
 .north-card img[src^="/assets/codex/"] {aspect-ratio:16/9;height:auto;max-height:none;object-fit:contain}
 .north-hero:has(img[src*="skadi-stage-"]) {grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}
 @media(max-width:650px){.north-hero:has(img[src*="skadi-stage-"]){grid-template-columns:1fr}}
+
+/* Fade stage edges into the hero while preserving faces and stage lighting. */
+.north-hero img[src*="skadi-stage-"] {
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 12%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 10%,#000 88%,transparent);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent,#000 12%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 10%,#000 88%,transparent);
+  mask-composite:intersect;
+}
