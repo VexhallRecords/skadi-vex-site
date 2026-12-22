@@ -6,7 +6,9 @@
     "song": "i-viking-forum-ver",
     "youtube": "WR0BkFhVQ7o",
     "file": "",
-    "art": "https://i.ytimg.com/vi/WR0BkFhVQ7o/hqdefault.jpg"
+    "art": "https://i.ytimg.com/vi/WR0BkFhVQ7o/hqdefault.jpg",
+    "uploadDate": "2026-12-17T16:45:07Z",
+    "duration": "PT1M44S"
   },
   {
     "id": "heart-of-the-gods",
@@ -15,7 +17,9 @@
     "song": "heart-of-the-gods",
     "youtube": "-IDIHkbNzpA",
     "file": "",
-    "art": "https://i.ytimg.com/vi/-IDIHkbNzpA/hqdefault.jpg"
+    "art": "https://i.ytimg.com/vi/-IDIHkbNzpA/hqdefault.jpg",
+    "uploadDate": "2026-12-11T08:30:10Z",
+    "duration": "PT2M28S"
   },
   {
     "id": "white-wolf",
@@ -24,7 +28,10 @@
     "song": "wolf-run",
     "youtube": "",
     "file": "/assets/white-dress.mp4",
-    "art": "/assets/white-dress-poster.webp"
+    "art": "/assets/white-dress-poster.webp",
+    "publicationSource": "https://www.youtube.com/watch?v=oBmzcZgzilE",
+    "uploadDate": "2026-11-21T05:57:06Z",
+    "duration": "PT46S"
   },
   {
     "id": "purple-performance",
@@ -33,7 +40,10 @@
     "song": "heart-of-the-gods",
     "youtube": "",
     "file": "/assets/heart-purple-short.mp4",
-    "art": "/assets/heart-performance-still.webp"
+    "art": "/assets/heart-performance-still.webp",
+    "publicationSource": "https://www.youtube.com/watch?v=0WE2gvSW_Y8",
+    "uploadDate": "2026-12-10T16:45:03Z",
+    "duration": "PT12S"
   },
   {
     "id": "wolf-run-short",
@@ -42,7 +52,9 @@
     "song": "wolf-run",
     "youtube": "TxfiKXhEw-k",
     "file": "",
-    "art": "https://i.ytimg.com/vi/TxfiKXhEw-k/hqdefault.jpg"
+    "art": "https://i.ytimg.com/vi/TxfiKXhEw-k/hqdefault.jpg",
+    "uploadDate": "2026-12-02T16:45:35Z",
+    "duration": "PT13S"
   },
   {
     "id": "the-hard-part",
@@ -51,7 +63,9 @@
     "song": "the-offering",
     "youtube": "MKtTd4JNhRQ",
     "file": "",
-    "art": "https://i.ytimg.com/vi/MKtTd4JNhRQ/hqdefault.jpg"
+    "art": "https://i.ytimg.com/vi/MKtTd4JNhRQ/hqdefault.jpg",
+    "uploadDate": "2026-11-09T10:30:08Z",
+    "duration": "PT3M42S"
   },
   {
     "id": "the-wound",
@@ -60,7 +74,9 @@
     "song": "the-wound",
     "youtube": "OMf3XIGqBJI",
     "file": "",
-    "art": "https://i.ytimg.com/vi/OMf3XIGqBJI/hqdefault.jpg"
+    "art": "https://i.ytimg.com/vi/OMf3XIGqBJI/hqdefault.jpg",
+    "uploadDate": "2026-11-03T16:45:32Z",
+    "duration": "PT1M59S"
   },
   {
     "id": "alfodur",
@@ -69,7 +85,9 @@
     "song": "alfodur",
     "youtube": "Y2qEE0bsg8g",
     "file": "",
-    "art": "https://i.ytimg.com/vi/Y2qEE0bsg8g/hqdefault.jpg"
+    "art": "https://i.ytimg.com/vi/Y2qEE0bsg8g/hqdefault.jpg",
+    "uploadDate": "2026-10-23T05:19:11Z",
+    "duration": "PT32S"
   },
   {
     "id": "the-warriors-will-not-fall",
@@ -78,6 +96,8 @@
     "song": "the-warriors-will-not-fall",
     "youtube": "ReU5908mH7Q",
     "file": "",
-    "art": "https://i.ytimg.com/vi/ReU5908mH7Q/hqdefault.jpg"
+    "art": "https://i.ytimg.com/vi/ReU5908mH7Q/hqdefault.jpg",
+    "uploadDate": "2026-12-18T13:31:09Z",
+    "duration": "PT25S"
   }
 ]

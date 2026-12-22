@@ -169,6 +169,7 @@ for f in F:
     kin=sorted([v for v in F if v!=f],key=lambda v:(v['song']==f['song'],v['category']==f['category']),reverse=True)[:2]
     body+='<h2>Watch next</h2>'+grid(card(filmurl(v),v['name'],v['category'],v['art']) for v in kin)+links([('All films','/cinema/')])
     data={'@type':'VideoObject','name':title,'description':desc,'thumbnailUrl':urljoin(BASE,f['art']),'byArtist':ARTIST}
+    data.update(uploadDate=f['uploadDate'], duration=f['duration'])
     data['contentUrl' if f['file'] else 'embedUrl']=urljoin(BASE,f['file']) if f['file'] else 'https://www.youtube-nocookie.com/embed/'+f['youtube']
     page(filmurl(f),title+' — Cinema',desc,body,f['art'],data)
 desc='Watch official music videos, Wolf Run performances and Nordic short films. Every screening leads back to its recording.'
