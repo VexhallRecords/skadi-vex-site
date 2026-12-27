@@ -75,7 +75,10 @@ for b in A:
         refs=[('Lyrics',songurl(t['lyrics']))] if t['lyrics'] else []
         trackrows+='<li><strong>'+str(i)+'. '+E(t['name'])+'</strong>'+links(refs+streaming(t))+'</li>'
     body=hero(b['name'],b['type']+' · '+fmt(b['date']),b['description'],b['art'],b['name']+' official cover')
-    body+=links(streaming(b))+ '<h2>Track listing</h2><ol class="north-list">'+trackrows+'</ol>'
+    release_links=streaming(b)
+    if b['id']=='when-the-gods-fall-silent':
+        release_links.append(('View the physical CD','/#when-the-gods-fall-silent-cd'))
+    body+=links(release_links)+ '<h2>Track listing</h2><ol class="north-list">'+trackrows+'</ol>'
     films=[f for f in F if any(f['song']==t['lyrics'] for t in b['tracks'])]
     if films:body+='<h2>Watch</h2>'+links([(f['name'],filmurl(f)) for f in films])
     kin=[x for x in A if x!=b and any(any(t['lyrics'] in c[3] for t in x['tracks']) and any(t['lyrics'] in c[3] for t in b['tracks']) for c in C)]

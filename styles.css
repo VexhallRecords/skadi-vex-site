@@ -43,6 +43,8 @@ section[id] { scroll-margin-top: 76px; }
   border: 1px solid #76608585;
   background: linear-gradient(120deg, #22192c, #111215 65%);
 }
+.cd-edition + .cd-edition { margin-top: clamp(24px, 4vw, 56px); }
+#when-the-gods-fall-silent-cd { scroll-margin-top: 6rem; }
 .cd-edition img { height: auto; }
 .cd-edition h3 { margin: 0; font-size: clamp(1.65rem, 3.5vw, 3.4rem); line-height: 1.05; }
 .cd-edition ul { padding-left: 1.2em; margin: 1.3em 0 1.7em; }
