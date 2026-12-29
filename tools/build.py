@@ -279,6 +279,8 @@ def sitemap_entry(url):
     if url.startswith(COD) and url != COD:
         artwork = '/assets/codex/'+url.strip('/').split('/')[-1]+'.webp'
         illustration = '<image:image><image:loc>'+BASE+artwork+'</image:loc></image:image>'
+    if url == '/seawolf/':
+        illustration = ''.join('<image:image><image:loc>'+BASE+'/assets/seawolf/'+name+'</image:loc></image:image>' for name in ['coastal-wolf-shore.webp', 'coastal-wolf-salmon.webp', 'coastal-wolf-family.webp', 'seawolf-single-cover.webp'])
     return '<url><loc>'+BASE+url+'</loc>'+illustration+'</url>'
 
 save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+''.join(sitemap_entry(u) for u in urls)+'</urlset>\n')
