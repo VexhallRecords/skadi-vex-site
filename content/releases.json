@@ -542,5 +542,29 @@
     "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/0f/cf/430fcfeb-cf98-7d98-96b5-9ba54230b52f/artwork.jpg/600x600bb.jpg",
     "youtube": "https://www.youtube.com/playlist?list=OLAK5uy_mdaloIxaQ7g581EC9MtxjYHbkjGGD3RFM",
     "description": "The official cinematic and the lyric sheet offer two ways into this October single."
+  },
+  {
+    "id": "seawolf-single",
+    "name": "SEAWOLF",
+    "date": "2027-01-01",
+    "type": "Single",
+    "art": "/assets/seawolf/seawolf-single-cover.webp",
+    "description": "SEAWOLF by SKAÐI VEX is a Nordic Folk Fusion single inspired by the coastal wolves of British Columbia. Released 1 January 2027 by VEXHALL RECORDS.",
+    "spotify": "https://open.spotify.com/track/71eadncmONGdFB8BWFU85I",
+    "apple": "https://music.apple.com/au/album/seawolf/6853522255?i=6853522256",
+    "itunes": "https://music.apple.com/au/album/seawolf/6853522255?app=itunes",
+    "genre": "Folk",
+    "duration": "PT2M13S",
+    "label": "VEXHALL RECORDS",
+    "tracks": [
+      {
+        "name": "SEAWOLF",
+        "spotify": "https://open.spotify.com/track/71eadncmONGdFB8BWFU85I",
+        "apple": "https://music.apple.com/au/album/seawolf/6853522255?i=6853522256",
+        "itunes": "https://music.apple.com/au/album/seawolf/6853522255?app=itunes",
+        "lyrics": "seawolf",
+        "duration": "PT2M13S"
+      }
+    ]
   }
 ]

@@ -60,7 +60,7 @@ def albumurl(b):return MUSIC+b['id']+'/'
 def cdurl(d):return COD+slug(d[1])+'/'
 def filmurl(f):return '/cinema/'+f['id']+'/'
 def songurl(k):return '/lyrics/'+k+'/'
-def streaming(t):return [(n,t.get(k)) for n,k in [('Spotify','spotify'),('Apple Music','apple'),('YouTube','youtube')]]
+def streaming(t):return [(n,t.get(k)) for n,k in [('Spotify','spotify'),('Apple Music','apple'),('Buy on iTunes','itunes'),('YouTube','youtube')]]
 def songlist(keys):
     out=''
     for k in keys:
@@ -89,11 +89,11 @@ for name,desc,art,keys in C:
     url=MUSIC+'discover/'+slug(name)+'/'
     body=hero(name,'Discover your SKAÐI',desc,'/assets/'+art,name+' campaign artwork')+songlist(keys)+links([('All collections',MUSIC+'#collections')])
     page(url,name+' — listening collection',desc,body,'/assets/'+art)
-body=hero('Discover your SKAÐI','Music discovery','Explore SKAÐI VEX’s Nordic folk metal by mood, from songs of the Norse gods to Viking workout music. Search the catalogue by release or track.','/assets/wolf-run.webp','Wolf Run single cover')
+body=hero('Discover your SKAÐI','Music discovery','Explore SKAÐI VEX’s Nordic Folk Fusion by mood, from songs of the Norse gods to Viking workout music. Search the catalogue by release or track.','/assets/seawolf/seawolf-single-cover.webp','Official SEAWOLF single cover')
 body+='<section id="collections"><h2>Choose a listening path</h2>'+grid(card(MUSIC+'discover/'+slug(n)+'/',n,'Collection','/assets/'+art,d) for n,d,art,_ in C)+'</section>'
 body+='<section id="catalogue"><h2>Released catalogue</h2>'+search('Find a release or track',[b['type'] for b in A])+grid(albumcard(b,True) for b in sorted(A,key=lambda b:b['date'],reverse=True))+'</section>'
 body+='<h2>On the horizon</h2>'+links([('Run With the Wolves · 5 March 2027','/#music'),('Catalogue artwork and announcements','/#music')])
-page(MUSIC,'Music and listening collections','Explore the official SKAÐI VEX discography, search tracks and find Nordic folk metal by mood.',body)
+page(MUSIC,'Music and listening collections','Explore the official SKAÐI VEX discography, search tracks and find Nordic Folk Fusion by mood.',body)
 # Codex and source notes
 POET='https://sacred-texts.com/book/the-poetic-edda'
 PROSE='https://myndir.uvic.ca/pdfs/DIS-Notes-Prose-Edda-Contents-Guide.pdf'
@@ -204,7 +204,7 @@ for name,code,path in world:
 body+='</svg><p id="pack-result" aria-live="polite"></p><p class="north-meta">Base map · '+a('https://www.naturalearthdata.com/','Natural Earth, 1:110m')+'</p>'
 for c in countries.values():body+='<p>'+E(country_note(c))+'</p>'
 page('/pack/','The Global Pack — international audience atlas','Explore the SKAÐI VEX world map and dated, label-confirmed community milestones.',body)
-bio='SKAÐI VEX is a virtual Nordic music artist released by VEXHALL RECORDS. Her catalogue brings folk-metal vocals, tribal percussion and cinematic storytelling to songs about wolves, freedom and the old gods. Wolf Run places the call of the pack at its centre. Heart of the Gods follows that solitary call into the collective voices of Viking Clans and Spirit of the Village.'
+bio='SKAÐI VEX is a virtual Nordic music artist released by VEXHALL RECORDS. Nordic Folk Fusion. Ancient voices. Modern rhythms. One Pack. One World. Her catalogue brings Nordic folk vocals, modern rhythms and cinematic storytelling to songs about wolves, freedom and the old gods. Wolf Run places the call of the pack at its centre. Heart of the Gods follows that solitary call into the collective voices of Viking Clans and Spirit of the Village.'
 body=hero('Media & press','VEXHALL RECORDS','Official biography, campaign artwork and listening links for editors, curators and collaborators.','/assets/skadi-press-portrait.webp','Official SKAÐI VEX artist portrait')+'<h2>Artist biography</h2><p class="north-prose">'+bio+'</p><h2>Press assets</h2>'+links([('Artist portrait · WebP','/assets/skadi-press-portrait.webp'),('Heart of the Gods · album cover','/assets/heart-of-the-gods-album.webp'),('Wolf Run · single cover','/assets/wolf-run.webp')])+'<h2>Music and official profiles</h2>'+links([('Spotify',SP),('Apple Music',AP),*SOCIAL.items()])+links([('Verified audience milestones','/pack/'),('Music catalogue','/music/')])
 page('/press/','Official SKAÐI VEX media and press','VEXHALL RECORDS artist biography, promotional portraits, album artwork and official profiles.',body,'/assets/skadi-press-portrait.webp')
 # Announced projects retain the label's dates and artwork without speculative release links.
@@ -262,7 +262,7 @@ h=Path('tools/templates/home.html').read_text()
 heart=albums['heart-of-the-gods']
 hb='<div class="buttons">'+''.join(a(url,label,'class="btn '+('gold' if i==0 else 'ghost')+'"') for i,(label,url) in enumerate(streaming(heart)) if url)+a(albumurl(heart),'Track listing','class="btn ghost"')+'</div>'
 h=h.replace('{{NAV}}',header(True)).replace('{{ALBUM_BUTTONS}}',hb).replace('{{DISCOVER_BUTTONS}}',links([('Discover your SKAÐI',MUSIC),('Spotify',SP),('Apple Music',AP),('YouTube channel',YT)]))
-h=h.replace('{{HEAD}}',UI+meta('/','SKAÐI VEX — official music and Nordic mythology','Explore Wolf Run, Heart of the Gods, the official songbook and the Nordic Codex.','/assets/wolf-run.webp')+schema({'@graph':[ARTIST,LABEL,{'@type':'WebSite','@id':BASE+'/#website','url':BASE+'/','name':'SKAÐI VEX','publisher':{'@id':LABEL['@id']},'about':{'@id':ARTIST['@id']}}]})).replace('{{FOOT_LINKS}}',navlist(extras+[('Nordic Codex',COD),('Privacy','/privacy/')]))
+h=h.replace('{{HEAD}}',UI+meta('/','SKAÐI VEX — official music and Nordic mythology','SEAWOLF is out now. Explore Nordic Folk Fusion, the official songbook and the Nordic Codex.','/assets/seawolf/seawolf-single-cover.webp')+schema({'@graph':[ARTIST,LABEL,{'@type':'WebSite','@id':BASE+'/#website','url':BASE+'/','name':'SKAÐI VEX','publisher':{'@id':LABEL['@id']},'about':{'@id':ARTIST['@id']}}]})).replace('{{FOOT_LINKS}}',navlist(extras+[('Nordic Codex',COD),('Privacy','/privacy/')]))
 for id,title,*_ in announced:
     h=h.replace('<h3>'+title.upper()+'</h3>','<h3>'+a(MUSIC+id+'/',title.upper())+'</h3>')
 for id,old in [('when-the-gods-fall-silent','When the Gods Fall Silent'),('the-hard-part-single','The Hard Part'),('thunder-in-the-blood','Thunder in the Blood'),('fenrir-unbound-single','Fenrir Unbound')]:
