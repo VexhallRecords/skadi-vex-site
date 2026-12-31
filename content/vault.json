@@ -63,20 +63,6 @@
     "height": 1402
   },
   {
-    "name": "The North Never Dies",
-    "art": "/assets/neon-north.webp",
-    "category": "Official posters",
-    "width": 1250,
-    "height": 1250
-  },
-  {
-    "name": "Run With the Wolves",
-    "art": "/assets/run-with-wolves.webp",
-    "category": "Official covers",
-    "width": 1250,
-    "height": 1250
-  },
-  {
     "name": "Mountain wilderness",
     "art": "/assets/thunder-textless.webp",
     "category": "Nordic wilderness",

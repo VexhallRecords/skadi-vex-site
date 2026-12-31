@@ -92,7 +92,7 @@ body,body.north-page{background-color:var(--n-bg);background-image:var(--night-s
 .featured.heart-release,.cd-edition{background:linear-gradient(120deg,#352a43,#1c2335 52%,#0d1b2a)}
 .physical-store{background:radial-gradient(ellipse at 20% 60%,#2a2540,transparent 62%),#0b1827}
 .world-copy{background:linear-gradient(130deg,#172f3e,#0a1928)}
-.listen.section{background:linear-gradient(90deg,#091727fa,#102334e6),url('/assets/run-with-wolves.webp') center/cover}
+.listen.section{background:linear-gradient(90deg,#091727fa,#102334e6),url('/assets/wolf-reign-cover.webp') center/cover}
 .controls{background:#0a1828}.banner{background-color:#102535}.album-group{border-color:var(--n-line)}
 body:has(#words) aside .listen a{color:var(--n-paper);background:#142838}
 body:has(#words) aside .listen a:first-child{background:var(--n-gold);color:#171716}
