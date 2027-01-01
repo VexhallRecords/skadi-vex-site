@@ -41,3 +41,6 @@
 
 /* Release campaign: retain full square artwork and responsive music actions. */
 .sw-release{scroll-margin-top:100px}.sw-release .sw-home-inner{grid-template-columns:minmax(160px,360px) minmax(0,1fr)}.sw-release .sw-campaign-line{font-weight:700;color:#f0f5fc;letter-spacing:.04em}.sw-release-links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.sw-release-links a{white-space:normal}.sw-release .sw-home-inner>div{min-width:0}.sw-release .aurora-text-link{display:inline-block;margin:4px 0}.sw-release .sw-home-inner>div>p:last-child{margin-bottom:0}@media(max-width:700px){.sw-release .sw-home-inner{grid-template-columns:1fr}.sw-release .sw-home-inner>a{max-width:360px;margin:auto;width:100%}.sw-release .sw-home-inner>div{width:100%}.sw-release .sw-home-inner img{max-width:none}}
+
+/* Physical single panel within the music catalogue. */
+.collector-edition{margin:38px 0;}.collector-edition .sw-cover img{border:1px solid #897b5b}.collector-edition h2{margin-top:0}.collector-edition .sw-kicker{color:#d0ae72;font-size:.78rem;letter-spacing:.09em;font-weight:700}.collector-edition .sw-action{max-width:100%;white-space:normal}.sw-music .sw-action{max-width:100%;white-space:normal}

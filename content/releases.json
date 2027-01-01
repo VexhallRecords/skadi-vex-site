@@ -556,6 +556,7 @@
     "genre": "Folk",
     "duration": "PT2M13S",
     "label": "VEXHALL RECORDS",
+    "physical": {"name": "SEAWOLF (Collector’s Edition)", "url": "https://elasticstage.com/skadivex/releases/seawolf-collectors-edition-singleep", "art": "/assets/seawolf/seawolf-collectors-edition-cover.webp", "date": "2027-01-01"},
     "tracks": [
       {
         "name": "SEAWOLF",
